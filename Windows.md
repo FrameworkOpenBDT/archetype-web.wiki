@@ -1,8 +1,14 @@
 ## Introdução
 
-   Iremos utilizar o arquétipo do Framework para construir nosso projeto em suma um arquétipo é um padrão ou modelo original a partir do qual todas as outras coisas do mesmo tipo são feitas.
+  Iremos utilizar o archetype do Framework para construir nosso projeto, um archetype cria um protótipo de projeto a partir de um modelo escolhido.
 
-## Baixando o arquétipo
+## Pré requisitos
+   
+  * A
+  
+
+ 
+## Baixando o archetype
 
    Iremos começar clonando um repositório GIT em nossa máquina.
 
