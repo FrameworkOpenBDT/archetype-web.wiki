@@ -43,10 +43,8 @@
 
    On the front page of the clip open.
    * Click "**file**".
-
-
-   * Click "**import**".
-   * Select "**maven**".
+   * Click "**import**".
+   * Select "**maven**".
    * Click "**there are maven projects into workspace**".
    * Click on browser and search for the design that was then created "**select pom**".
    * Click "**ok**".
