@@ -1,5 +1,3 @@
-## Importando o projeto no eclipse
-
 ## Introdução
 
    Iremos utilizar o arquétipo do Framework para construir nosso projeto em suma um arquétipo é um padrão ou modelo original a partir do qual todas as outras coisas do mesmo tipo são feitas.
