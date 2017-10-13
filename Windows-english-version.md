@@ -31,11 +31,11 @@
  
    * The id artifact is the name of your project.
 
-   * Your "** version **" is what version of your code examples are "1.0", "1.2", "1.8", and so on.
+   * Your "**version**" is what version of your code examples are "1.0", "1.2", "1.8", and so on.
 
-   * "** Packge **" will leave blank just press enter. .
+   * "**Packge**" will leave blank just press enter.
 
-   * Check all the data if they are correct just press "** Y **".
+   * Check all the data if they are correct just press "**Y**".
 
    With that your project is finished.
 
