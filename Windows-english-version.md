@@ -42,7 +42,7 @@
 ## Importing the project into eclipse
 
    On the front page of the clip open.
-  
+   *  dfsfdf
    * Click "**file**".
    * Click "**import**".
    * Select "**maven**".
