@@ -61,4 +61,6 @@
    * Clique em "**ok**".
    * Espere até que o eclipse termine o carregamento e construção, após isto seu projeto esta pronto para uso.
 
+## Como usar o Framework OpenBDT ?
 
+  * [Primeira Automação][Executando a primeira automação com o OpenBDT]. 
