@@ -6,12 +6,12 @@
    
   Você precisará ter instalado e configurado em sua máquina, (alguns destes recursos não necessitam de uma instalação apenas se fazendo necessário seu download e configurações). 
  
- * [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 1.8 ou superior. 
- * GIT 2.14.1 ou superior. 
- * Google Chrome 61.03 ou superior.
- * Apache Maven 3.5 ou superior.
- * Eclipse ide Mars ou superior.   
- * Chrome Driver
+ * [Java JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) ou superior. 
+ * [GIT 2.14.1] ou superior. 
+ * [Google Chrome 61.03] ou superior.
+ * [Apache Maven 3.5] ou superior.
+ * [Eclipse ide] 
+ * [Chrome Driver]
 
 ## Baixando o archetype
 
