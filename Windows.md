@@ -63,4 +63,4 @@
 
 ## Como usar o Framework OpenBDT ?
 
-  * [Primeira Automação][Executando a primeira automação com o OpenBDT]. 
+  * [Primeira Automação || Executando a primeira automação com o OpenBDT]. 
