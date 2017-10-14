@@ -37,7 +37,7 @@
 
    * Sera apresentado sua lista de catálogos escolha o *__io.openBDT__* para isso basta digitar o id que aparece na frente de *__OpenBDT__* e teclar enter. 
 
-   * Em "**groupId**" colocaremos o id de nosso projeto, por exemplo *__br.com.my.projeto__*, ele consiste em "__*domínio + nome da empresa*__" 
+   * Em "**groupId**" colocaremos o id de nosso projeto, por exemplo *__br.com.meu.projeto__*, ele consiste em "__*domínio + nome da empresa*__" 
  
    * O "**ArtifactId**" é sera o nome de seu projeto. 
 
