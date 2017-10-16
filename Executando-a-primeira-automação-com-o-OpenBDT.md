@@ -3,10 +3,10 @@
  ### Thucydides.properties
 
   Você precisará setar algumas configurações no arquivo  "**Thucydides.properties**"
+  
+  * Precisaremos setar qual web browser iremos utilizar, estarei utilizando o Google Chrome, irei setar a linha do drive como "**webdriver.driver=chrome**".
 
-     #thucydides.requirements.dir=src/test/resources/net/serenity_bdd/samples/etsy/features
-
-     webdriver.driver=chrome
+  * É 
      webdriver.chrome.driver=C:/Users/Public/navegadores/Chrome/chromedriver.exe
 
      #webdriver.driver=firefox
