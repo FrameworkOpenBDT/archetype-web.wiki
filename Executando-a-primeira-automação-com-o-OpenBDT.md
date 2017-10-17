@@ -1,6 +1,8 @@
-## Configurações inicias
+# Configurações inicias
 
- ### Thucydides.properties
+ ## Thucydides.properties
+
+  ## Browser
 
   Você precisará realizar algumas configurações no arquivo "**Thucydides.properties**".
   
