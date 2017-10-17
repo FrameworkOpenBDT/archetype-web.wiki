@@ -2,10 +2,10 @@
 
  ## Thucydides.properties
 
+ Você precisará realizar algumas configurações no arquivo "**Thucydides.properties**".
+
   ### Browser
 
-  Você precisará realizar algumas configurações no arquivo "**Thucydides.properties**".
-  
   * Precisaremos explicitar qual web browser iremos utilizar, utilizarei o Google Chrome, Portanto o drive passa a ser: 
   "**webdriver.driver=chrome**".
 
