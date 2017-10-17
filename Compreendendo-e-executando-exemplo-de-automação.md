@@ -25,4 +25,6 @@
    Para salvar o report produzido no caminho que deseja modifique a linha "**serenity.outputDirectory=C:/report/bdd**", apenas se faz necessário que modifique o caminho da pasta e o Framework estará pronto para salvar seus report's no diretório desejado.
 
 
-## Gherking 
+## Gherkin
+
+ 
