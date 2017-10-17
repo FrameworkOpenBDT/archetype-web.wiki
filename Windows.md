@@ -19,7 +19,7 @@
 
    (Obs: recomendamos que crie no caminho **C:\User\My.USER\Archetype**).
 
-   Use o comando **git clone https://github.com/OpenBDT/archetype.git**  
+   Use o comando "*git clone https://github.com/OpenBDT/archetype.git*"
 
 ## Instalação
 
