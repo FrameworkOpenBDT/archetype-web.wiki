@@ -1,8 +1,8 @@
 ## Configurações inicias
 
- ### Thucydides.properties
+ ## Thucydides.properties
 
-  #### Browser
+  ### Browser
 
   Você precisará realizar algumas configurações no arquivo "**Thucydides.properties**".
   
@@ -12,7 +12,7 @@
   * Explicitaremos agora o drive para interagir com o browser, o meu drive é o "__chromedriver__" pois 
   utilizo o browser Google Chrome: "**webdriver.chrome.driver=C:/Users/Public/navegadores/Chrome/chromedriver.exe**".
 
-  ##### Utilizando outro browser
+  ### Utilizando outro browser
    
    Para utilizar outro browser modificaremos o "__webdriver.driver__" e o "__webdriver.chrome.driver__", como no exemplo abaixo: 
        
