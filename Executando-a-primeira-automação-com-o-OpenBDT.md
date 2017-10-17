@@ -1,4 +1,4 @@
-## Configurações inicias
+# Configurações inicias
 
  ## Thucydides.properties
 
