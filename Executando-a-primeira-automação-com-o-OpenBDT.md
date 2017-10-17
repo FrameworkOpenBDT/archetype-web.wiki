@@ -12,8 +12,8 @@
 
   ### Utilizando outro browser
    
-   Veja que para utilizarmos outro browser mudaremos o nome do browser e seus respectivo drivier para saber mais sobre quais browser o frame da suporte consulte a documentação do kokokokokoko
-     #webdriver.driver=firefox
-     #webdriver.chrome.driver=C:/desenvolvimento/tools/geckodriver-v0.11.1-win64/geckodriver.exe
+   Para utilizar outro browser modificaremos o "__webdriver.driver__" e o "__webdriver.chrome.driver__", como no exemplo abaixo: 
+       webdriver.driver=firefox
+       webdriver.chrome.driver=C:/desenvolvimento/tools/geckodriver-v0.11.1-win64/geckodriver.exe
 
      serenity.outputDirectory=C:/report/bdd
