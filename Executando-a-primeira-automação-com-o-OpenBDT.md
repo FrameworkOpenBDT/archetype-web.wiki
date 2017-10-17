@@ -1,6 +1,4 @@
-# Configurações inicias
-
- ## Thucydides.properties
+## Thucydides.properties
 
  Você precisará realizar algumas configurações no arquivo "**Thucydides.properties**".
 
@@ -19,4 +17,9 @@
        webdriver.driver=firefox
        webdriver.chrome.driver=C:/desenvolvimento/tools/geckodriver-v0.11.1-win64/geckodriver.exe
 
-     serenity.outputDirectory=C:/report/bdd
+   Para consultar demais browser click aqui.
+
+  ### Caminho Do Report
+   
+   O Framework OpenBDT Produz Report para suas execuções, esses report's podem ser salvos no caminho mais comodo para você.
+   Para salvar o report produzido no caminho que deseja modifique a linha "**serenity.outputDirectory=C:/report/bdd**", apenas se faz necessário que modifique o caminho da pasta e o Framework estará pronto para salvar seus report's no diretório desejado.
