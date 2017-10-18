@@ -1,7 +1,5 @@
 #Configurando ambiente de desenvolvimento (JDK)
 
-----
-
 ##Introdução
 
 olá colaborador, você já deve ter ouvido falar de java alguma vez na sua vida, mas você sabe o quê é o java? 
