@@ -121,121 +121,74 @@
    
    "**![]()**" 
   
-  5° Passo: No campo "nome da variável" Iremos colocar "JAVA_HOME", 
-  6° Passo: No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma).
+  5° Passo: No campo "nome da variável" Iremos colocar "JAVA_HOME", no campo "valor da variável"  você ira colocar o 
+  caminho da instalação do seu jdk (Obs: se você esta seguindo todo nosso tutorial até aqui o caminho da instalação será 
+  em C:\Program Files\Java\{versão do java este ultimo nível das pastas e geralmente o nome com o numero da versão que  
+  estará sendo instalada em sua máquina}) o meu ficou assim:
 
    "**![]()**"
 
 
+  6° Passo: No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma).
 
-
-Click em editar
-
-![click em editar .png](https://bitbucket.org/repo/jAo4pj/images/3637778631-click%20em%20editar%20.png)
-
-
-
-
-Então sera aberta a tela de edição
-
-![editar variavel de ambiente janela menor .png](https://bitbucket.org/repo/jAo4pj/images/2602596898-editar%20variavel%20de%20ambiente%20janela%20menor%20.png)
-
-
-
-
-
-5° Passo: No campo valor da variável navegue até o último ponto e vírgula e comece a escrever após ele.
-
-![variavel campo .png](https://bitbucket.org/repo/jAo4pj/images/3616464911-variavel%20campo%20.png)
-
-
-
-
-Escreva por extenso o caminho de instalação do seu Java com o "\bin" para que o sistema saiba reconhecer os binários do Java (obs: orientamos que vá ate a pasta "bin" do Java instalado em program files, copie o caminho da pasta como texto assim é reduzida a possibilidade de erro na orientação da sua path)
-
-*alguns sistemas dependendo da configuração vão estar com o caminho escrito como "arquivos de programas" ao invés de "program files" *
-
-![arquivos e programas ou program fieles.png](https://bitbucket.org/repo/jAo4pj/images/1534815402-arquivos%20e%20programas%20ou%20program%20fieles.png)
-
-
-Click com o direito do mouse e copie o endereço como texto.
-
-![copiar endereco como texto .png](https://bitbucket.org/repo/jAo4pj/images/1762731245-copiar%20endereco%20como%20texto%20.png)
-
-
-Após setar o caminho encerre sua escrita com ";" assim o sistema sabe que sua "path" Java termina ali.
-
-![termino da escrita.png](https://bitbucket.org/repo/jAo4pj/images/3323696142-termino%20da%20escrita.png)
-
-
-6° Passo: Click em "OK" para salvar a configuração da sua "path".
-
-![click em ok para salvar a edicao da path.png](https://bitbucket.org/repo/jAo4pj/images/2384597881-click%20em%20ok%20para%20salvar%20a%20edicao%20da%20path.png)
-
-
-
-
-Click em "OK" para sair.
-
-
-![sai com o ok.png](https://bitbucket.org/repo/jAo4pj/images/3822124660-sai%20com%20o%20ok.png)
-
-
-
-
-Click em "OK" para sair.
-
-![sai com o ok das propriedades do sistema .png](https://bitbucket.org/repo/jAo4pj/images/4152352950-sai%20com%20o%20ok%20das%20propriedades%20do%20sistema%20.png)
-
-
-
-
-Click em "x" para fechar o "Panela de Sistema".
-
-![saaindo clicando no botao x.png](https://bitbucket.org/repo/jAo4pj/images/310684636-saaindo%20clicando%20no%20botao%20x.png)
-
-
-
-----
-
-### Iniciando teste de configuração
-
-Agora iniciar o primeiro de dois testes para verificarmos se nosso ambiente java está devidamente configurado.
-
-
-1° Passo: Abra o menu iniciar :
-
-![iniciar .png](https://bitbucket.org/repo/jAo4pj/images/1081309902-iniciar%20.png)
-
-
-
-Na barra de pesquisa digite "CMD", 
-
-![aberto menu iniciar .png](https://bitbucket.org/repo/jAo4pj/images/3583419256-aberto%20menu%20iniciar%20.png)
-
-
-
-Click no "CMD". 
-
-![digitado cmd.png](https://bitbucket.org/repo/jAo4pj/images/2379117194-digitado%20cmd.png)
-
-
-
-Então ira abir o Prompt de comandos do Windows.
-
-![promp.png](https://bitbucket.org/repo/jAo4pj/images/3997900325-promp.png)
-
-
-
-2° Passo: Digite no CMD "java - version" a seguinte mensagem devera ser exibida , " java version '1.8.0_144' ":
    
-![java - version.png](https://bitbucket.org/repo/jAo4pj/images/2236114892-java%20-%20version.png)
-Com esta mensagem temos certeza de que configuramos corretamente o java e o segundo teste não se faz tão necessário, porém e recomendável que você o faça.
- 
+
+  Click em editar
+
+   "**![]()**"
+
+  Então sera aberta a tela de edição
+
+   "**![]()**"
+
+  7° Passo: No campo "valor da variável" navegue até o final dos valores nela escritos caso o ultimo caractere do valora 
+  da variável não seja um ";" ponto e vírgula adicione o ";" e então comece a escrever após ele, digite os seguintes 
+  valores "%JAVA_HOME%\bin;%JAVA_HOME%\lib;" , após digitado deverá ficar como na imagem abaixo.
+
+   "**![]()**"
+
+  Então clique em "OK" para salvar a configuração da sua "path".
+
+   "**![]()**"
+
+  Então Clique em "OK" para sair.
+
+   "**![]()**"
+
+  Então Clique em "OK" para sair.
+
+   "**![]()**"
+
+  Então Clique em "x" para fechar o "Panela de Sistema".
+
+   "**![]()**"
+
 ----
 
-Parabéns colaborador você acaba de concluir nosso tutorial de configuração do ambiente Java de desenvolvimento, para saber mais sobre Java voltado para automação web click [aqui](./Maravilhoso mundo do java).
+ ### Iniciando teste de configuração
 
+  Agora iniciar o teste para verificarmos se nosso ambiente java está devidamente configurado.
+
+  1° Passo: Abra o menu iniciar :
+
+   "**![]()**"
+
+  Na barra de pesquisa digite "CMD" e então Clique no "CMD". 
+
+   "**![]()**"
+
+  Então ira abir o Prompt de comandos do Windows.
+
+   "**![]()**"
+
+  2° Passo: Digite no CMD "javac - version" a seguinte mensagem devera ser exibida , " java version '{a versão do java que 
+  você instalou}' ":
+
+   "**![]()**"
+   
+  3° Passo: Digite no CMD "java -version" a seguinte mensagem devera ser exibida , "java version "a versão que você instalou" Java(TM) SE Runtime Environment (build a versão que você instalou)
+          Java HotSpot(TM) Client VM (build 25.numero da release-b01, mixed mode, sharing)":
+
+   "**![]()**"
 ----
-
 ----
