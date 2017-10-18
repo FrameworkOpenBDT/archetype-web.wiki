@@ -19,9 +19,6 @@
    (Obs: recomendamos que por motivos de boas praticas crie um diretório no caminho **C:\User\{seu.usuario}\Archetype**).
 
    Para continuar com a clonagem do repositório e download do archetype click [[aqui | Baixando o archetype para nosso repositório local]].
-   
-      
-vai para o novo =   Use o comando "*git clone https://github.com/OpenBDT/archetype.git*"
 
 ## Instalação
 
