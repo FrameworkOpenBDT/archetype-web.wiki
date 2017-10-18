@@ -115,7 +115,7 @@
 
   4° Passo: No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma).
 
-![no grid selecione a path.png](https://bitbucket.org/repo/jAo4pj/images/1288933758-no%20grid%20selecione%20a%20path.png)
+   "**![]()**"
 
 
 
