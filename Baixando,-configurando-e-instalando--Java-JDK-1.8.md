@@ -13,6 +13,7 @@
 Para ir direto a página de download do Kit Java clique neste link : 
 [__java JDK download__](http://www.oracle.com/technetwork/pt/java/javase/downloads/index.html)
 
+
 Estando na página de download que deverá ser parecida com a da imagem abaixo:
 
 "**![imagem_da_pagina_de_dowload_Java_JDK .png]()**"
@@ -20,14 +21,16 @@ Estando na página de download que deverá ser parecida com a da imagem abaixo:
 
 
 
-Selecione o download do kit Java Platform (JDK) 8u111 / 8u112.
 
-![selecionar aqui o download.png](https://bitbucket.org/repo/jAo4pj/images/790602846-selecionar%20aqui%20o%20download.png)
+Selecione o download do kit Java Platform (JDK) 8u111 / 8u112:
+
+"**![selecionar_aqui_o_botao_download_JDK.png]()**"
 
 
 
 
-Então esta página ira carregar:
+
+Então esta página ou uma semelhante a está ira carregar:
 
 ![pagina carregada numero 3.png](https://bitbucket.org/repo/jAo4pj/images/2272529399-pagina%20carregada%20numero%203.png)
 
