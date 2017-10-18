@@ -6,7 +6,7 @@
    
   Você precisará ter instalado e configurado em sua máquina, (alguns destes recursos não necessitam de uma instalação apenas se fazendo necessário seu download e configurações). 
  
- * [Java JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) ou superior. 
+ * [[Java JDK 1.8 | Baixando, configurando e instalando Java JDK 1.8]]
  * [GIT 2.14.1](https://git-for-windows.github.io/) ou superior. 
  * [Google Chrome 61.03](https://www.google.com.br/chrome/browser/desktop/index.html) ou superior.
  * [Apache Maven 3.5](https://maven.apache.org/download.cgi) ou superior.
