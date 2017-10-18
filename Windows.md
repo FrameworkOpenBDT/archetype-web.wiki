@@ -10,8 +10,8 @@
  * [[ GIT 2.14.1 | Baixando e  instalando GIT 2.14.1.]].
  * [Google Chrome 61.03](https://www.google.com.br/chrome/browser/desktop/index.html) ou superior.
  * [[Apache Maven 3.5 | Baixando e configurando Apache Maven 3.5 ]].
- * [[ide | ]]
- * [[Chrome Driver | Chrome Driver ]]
+ * [[ide | IDE ]].
+ * [[Chrome Driver | Chrome Driver ]].
 
 ## Baixando o archetype
 
