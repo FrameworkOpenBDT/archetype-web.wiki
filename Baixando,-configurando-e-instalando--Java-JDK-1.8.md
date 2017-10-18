@@ -1,6 +1,8 @@
 # Configurando ambiente de desenvolvimento (JDK)
 
-##Introdução
+----
+
+## Introdução
 
 olá colaborador, você já deve ter ouvido falar de java alguma vez na sua vida, mas você sabe o quê é o java? 
 
@@ -51,7 +53,7 @@ Com os termos aceitos você deverá selecionar o quite correspondente a seu sist
 
 ----
 
-###Instalação
+### Instalação
  
 1° Passo: localize o .exe do java que você baixou (provavelmente estará na pasta Downloads caso não esteja clique [aqui](./Encontrando meus arquivos baixados pelo navegador) e aprenda como visualizar os downloads feitos pelo seu navegar e os caminhos dos arquivos baixados).
 
@@ -240,7 +242,7 @@ Click em "x" para fechar o "Panela de Sistema".
 
 ----
 
-###Iniciando testes de configuração
+### Iniciando testes de configuração
 
 Agora iniciar o primeiro de dois testes para verificarmos se nosso ambiente java está devidamente configurado.
 
@@ -281,7 +283,7 @@ Com esta mensagem temos certeza de que configuramos corretamente o java e o segu
 
 
 ```
-#!java
+# !java
 
 public class Teste{
        public static void main(String [] args){
@@ -338,6 +340,3 @@ Parabéns colaborador você acaba de concluir nosso tutorial de configuração d
 ----
 
 ----
-
-
-Dúvidas, sugestões ou criticas. [Entre em contato com os responsáveis pelos projetos Framework de automação BDT RSI e Wiki de treinamentos para o Framework BDT RSI](./Fale conosco).
