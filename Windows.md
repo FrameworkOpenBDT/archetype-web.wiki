@@ -13,45 +13,61 @@
  * [[ide | IDE ]].
  * [[Chrome Driver | Chrome Driver ]].
 
-## Baixando o archetype
+## Baixando o archetype para nosso repositório local
 
-   Iremos começar clonando um repositório GIT em nossa máquina.
+   Iremos começar clonando um repositório GIT em nossa máquina,
+   (Obs: recomendamos que por motivos de boas praticas crie um diretório no caminho **C:\User\{seu.usuario}\Archetype**).
 
-   (Obs: recomendamos que crie no caminho **C:\User\My.USER\Archetype**).
-
-   Use o comando "*git clone https://github.com/OpenBDT/archetype.git*"
+   Para continuar com a clonagem do repositório e download do archetype click [[aqui | Baixando o archetype para nosso repositório local]].
+   
+      
+vai para o novo =   Use o comando "*git clone https://github.com/OpenBDT/archetype.git*"
 
 ## Instalação
 
-   Para a instalação do archetype execute os comandos "**cd pasta_repositorio_clonado_do_archetype**", dentro desta pasta execute o comando "**mvn clean install -DskipTests=true**".
+   Após realizar o passo de clonagem e download do archetype com sucesso, iremos realizar a instalação do archetype, para instalar o archetype que você baixou clique [[aqui | instalação do Archetype]] e vá para o nosso tutorial de instalação do archetype. 
 
-   Isso ira instalar o archetype em seu catalogo local.
+
+vai para o novo = execute os comandos "**cd pasta_repositorio_clonado_do_archetype**", dentro desta pasta execute o comando "**mvn clean install -DskipTests=true**".
+
+vai para o novo = Isso ira instalar o archetype em seu catalogo local.
 
 ## Reutilização do archetype
    
-   Para que você possa reutilizar o archetype em outras máquinas sem precisar baixá-lo novamente da web exclua a pasta "*target*" que foi gerada durante a instalação, dentro do diretório que executou o comando de instalação execute o comando "**rm -vrf target**".
+   (Obs: Esta parte e opcional caso não queira vela pode pula-la).
+   Para que você possa reutilizar o archetype em outras máquinas sem precisar baixá-lo novamente da web, exclua a pasta 
+   "*target*" que foi gerada durante a instalação dentro da pasta do repositório clonado.
+   (Obs: se você está seguindo nosso tutorial ate aqui provavelmente sua target estará dentro do caminho **C:\User\
+   {seu.usuario}\Archetype\Archetype**)
 
 ## Criação do projeto via archetype
 
-   Com o archetype instalado em nosso catalogo criaremos um maven project, abra o git bash no diretório que deseja criar o projeto e execute o comando "**mvn archetype:generate -DarchetypeCatalog=local**" 
+   Agora que configuramos todos os pré requisitos baixamos e instalamos corretamente o archetype iremos iniciar a geração 
+   de nosso [[primeiro projeto com o archetype OpenBDT | gerando meu primeiro projeto com o archetype OpenBDT ]].
+   
+nova = Criaremos um maven project, abra o 
+nova =   git bash no diretório que deseja criar o projeto e execute o comando "**mvn archetype:generate -
+nova =   DarchetypeCatalog=local**" 
 
-   * Sera apresentado sua lista de catálogos escolha o *__io.openBDT__* para isso basta digitar o id que aparece na frente de *__OpenBDT__* e teclar enter. 
+nova =   * Sera apresentado sua lista de catálogos escolha o *__io.openBDT__* para isso basta digitar o id que aparece na nova = frente de *__OpenBDT__* e teclar enter. 
 
-   * Em "**groupId**" colocaremos o id de nosso projeto, por exemplo *__br.com.meu.projeto__*, ele consiste em "__*domínio + nome da empresa*__" 
+nova =   * Em "**groupId**" colocaremos o id de nosso projeto, por exemplo *__br.com.meu.projeto__*, ele consiste em 
+nova = "__*domínio + nome da empresa*__" 
  
-   * O "**ArtifactId**" é sera o nome de seu projeto. 
+nova =   * O "**ArtifactId**" é sera o nome de seu projeto. 
 
-   * Sua "**version**" consiste em qual versão seu código está exemplos  "1.0" , "1.2" , "1.8" etc.  
+nova =   * Sua "**version**" consiste em qual versão seu código está exemplos  "1.0" , "1.2" , "1.8" etc.  
 
-   * "**Package**" deixaremos em branco apenas teclaremos enter.
+nova =   * "**Package**" deixaremos em branco apenas teclaremos enter.
 
-   * Confira todos os dados caso estejam corretos apenas tecle "**Y**" e enter. 
+nova =   * Confira todos os dados caso estejam corretos apenas tecle "**Y**" e enter. 
 
-   Com isso seu projeto esta gerado. 
+nova =   Com isso seu projeto esta gerado. 
 
 ## Importando o projeto no eclipse 
 
-   Na pagina inicial do eclipse.
+   Com sua ide descompactada e aberta na workspace indicada por nossos tutoriais vá para a pagina inicial do eclipse 
+   aberto e inicie os passos abaixo.
   
    * Clique em "**file**".
    * Clique em "**import**".
