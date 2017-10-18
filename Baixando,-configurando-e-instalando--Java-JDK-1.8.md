@@ -4,7 +4,9 @@
 
  Java é uma linguagem de programação orientada a objetos que utiliza os conceitos de maquina virtual (JVM) e bytecode para gerar códigos 100% portáveis, dado sua robustez e segurança entre outros vários atributos java conquistou o mercado e atualmente é a linguagem mais utilizada nas mais variadas aplicações.
 
-## INICIANDO AS CONFIGURAÇÕES
+## Iniciando as configurações
+
+----
 
  ### Download
 
@@ -36,6 +38,8 @@
   64 bits e etc:
 
    "**![Download_java_JDK_32_para_windows.png]()**"
+
+----
 
  ### Instalação
  
