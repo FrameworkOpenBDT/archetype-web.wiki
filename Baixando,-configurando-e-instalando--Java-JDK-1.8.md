@@ -78,59 +78,42 @@
 
 ----
 
-### Adicionando Java as variáveis de ambiente
+ ### Adicionando Java as variáveis de ambiente
 
+  Sempre escutamos falar que é essencial configurar as variáveis de ambiente para alguns programas mas, O que e variável 
+  de ambiente e para que serve as tais variáveis? 
 
-Sempre escutamos falar que é essencial configurar as variáveis de ambiente para alguns programas mas, O que e variável de ambiente e para que serve as tais variáveis? 
+  De forma resumida, variável de ambiente nada mais é do que uma variável que geralmente contém informações sobre o 
+  sistema, como caminhos de diretórios específicos, caminhos para executáveis, caminhos para binários, preferências do 
+  utilizador etc. elas são muito usadas para optimizar nossas tarefas do dia-a-dia ao deixar bem mais acessíveis recursos 
+  que usamos com demasiada frequência. 
 
-De forma resumida, variável de ambiente nada mais é do que uma variável que geralmente contém informações sobre o sistema, como caminhos de diretórios específicos, caminhos para executáveis, caminhos para binários, preferências do utilizador etc. elas são muito usadas para optimizar nossas tarefas do dia-a-dia ao deixar bem mais acessíveis recursos que usamos com demasiada frequência. 
+  Ao termino desta configuração de variáveis " path " seremos capazes de chamar comandos Java de qualquer parte do nosso 
+  disco.
 
-Ao termino desta configuração de variáveis " path " seremos capazes de chamar comandos Java de qualquer parte do nosso disco.
+  Vamos ao passo a passo.
 
-Vamos ao passo a passo.
+  1° Passo: abra o "Painel do Sistema" (* dica Acione as teclas "**windows+pause/break**" *): 
 
-1° Passo: Acione as teclas "windows+pause/break" e aba de "Painel do Sistema": 
+   "**![painel_de_sistema.png]()**"
 
-![painel de sistema.png](https://bitbucket.org/repo/jAo4pj/images/2463720965-painel%20de%20sistema.png)
+  2° Passo: Clique em "configurações avançadas do sistema":
+   
+   "**![configuracoes_avancadas_do_sistema.png]()**"
 
+  Então se abrira Abrira a janela de "propriedades do sistema":
 
+   "**![propriedades_do_sistema.png]()**"
 
+  3° Passo: Click em "variáveis de ambiente":
 
+   "**![clique_em_variaveis_de_ambiente.png]()**"
 
-Caso não tenha conseguido abrir o "Painel de Sistema" com o "windows+pause/break" Você também pode abri-lo realizando os seguintes procedimentos: [procedimentos de abertura do painel de sistema](./Versão do meu SO Windows).
+  Então se abria uma pequena janela para a configurações das variáveis:
 
+   "**![janela_de_vairaveis_de_ambiente.png]()**"
 
-
-
-2° Passo: Clique em "configurações avançadas do sistema" .
-
-![click em configuracoes avancadas .png](https://bitbucket.org/repo/jAo4pj/images/3731578462-click%20em%20configuracoes%20avancadas%20.png)
-
-
-
-Abrira a janela de "propriedades do sistema".
-
-![propriedades do sistema.png](https://bitbucket.org/repo/jAo4pj/images/3434837017-propriedades%20do%20sistema.png)
-
-
-
-
-
-3° Passo: Click em "variáveis de ambiente".
-
-![clique em variaveis de ambiente .png](https://bitbucket.org/repo/jAo4pj/images/964824286-clique%20em%20variaveis%20de%20ambiente%20.png)
-
-
-
-
-Então se abria uma pequena janela para a configurações das variáveis.
-
-![janela de vairaveis de ambientwe .png](https://bitbucket.org/repo/jAo4pj/images/2415303364-janela%20de%20vairaveis%20de%20ambientwe%20.png)
-
-
-
-
-4° Passo: No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma).
+  4° Passo: No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma).
 
 ![no grid selecione a path.png](https://bitbucket.org/repo/jAo4pj/images/1288933758-no%20grid%20selecione%20a%20path.png)
 
@@ -206,7 +189,7 @@ Click em "x" para fechar o "Panela de Sistema".
 
 ----
 
-### Iniciando testes de configuração
+### Iniciando teste de configuração
 
 Agora iniciar o primeiro de dois testes para verificarmos se nosso ambiente java está devidamente configurado.
 
@@ -240,63 +223,6 @@ Então ira abir o Prompt de comandos do Windows.
 ![java - version.png](https://bitbucket.org/repo/jAo4pj/images/2236114892-java%20-%20version.png)
 Com esta mensagem temos certeza de que configuramos corretamente o java e o segundo teste não se faz tão necessário, porém e recomendável que você o faça.
  
-
-
-
-3° Passo: Para o segundo teste iremos abrir o bloco de notas e digitar o trecho de código abaixo. 
-
-
-```
-# !java
-
-public class Teste{
-       public static void main(String [] args){
-          
-            System.out.println("Hello World");
-       }
-}
-
-```
-
-Após digitar este código iremos salva-lo em nossa "área de trabalho" com o nome "Teste" e a extensão iremos alterar de ".txt" para ".java"
-
-![salvando como .java na area de trabalho .png](https://bitbucket.org/repo/jAo4pj/images/3687181512-salvando%20como%20.java%20na%20area%20de%20trabalho%20.png)
-
-
-
-4° Passo: Na área de trabalho segure o shift e click com o direito do mouse, depois click em "abrir nova janela de comando aqui".
-
-![area de trabalho .png](https://bitbucket.org/repo/jAo4pj/images/67097185-area%20de%20trabalho%20.png)
-
-
-
-
-
-5° Passo: Digite no "CMD" o comando "javac" seguido pelo "nome+extensão", seguindo nosso tutorial tudo digitado deverá ficar "javac Teste.java" tecle enter para executar o comando de compilação "javac".
-
-
-
-
-![digitando para compilar .png](https://bitbucket.org/repo/jAo4pj/images/3660141584-digitando%20para%20compilar%20.png)
-
-
-
-
-Notara que surgiu um arquivo com o mesmo nome do nosso arquivo Java porém com a extensão ".class" este e o compilado do Java , a java virtual machine ira ler e interpretar este arquivo como um programa de computador escrito em bytecode.
-
-
-![teste .callss a.png](https://bitbucket.org/repo/jAo4pj/images/2148853535-teste%20.callss%20a.png)
-
-
-
-
-
-Agora iremos executar nosso arquivo de teste, ainda no CMD digite "java nome_do_arquivo",  seguindo nosso tutorial o comando deve ficar assim "java Teste" tecle enter então deverá aparecer a mensagem "olá mundo".
-
-
-![Hello World.png](https://bitbucket.org/repo/jAo4pj/images/3074800885-Hello%20World.png)
-
-
 ----
 
 Parabéns colaborador você acaba de concluir nosso tutorial de configuração do ambiente Java de desenvolvimento, para saber mais sobre Java voltado para automação web click [aqui](./Maravilhoso mundo do java).
