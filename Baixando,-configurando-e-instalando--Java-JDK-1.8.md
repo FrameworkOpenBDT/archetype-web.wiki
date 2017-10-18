@@ -1,5 +1,3 @@
-![ad](https://www.google.com.br/search?q=letra+a&source=lnms&tbm=isch&sa=X&ved=0ahUKEwityrnp0PrWAhVDFpAKHfFFA-cQ_AUICigB&biw=1360&bih=637#imgrc=veKwBa8coWgCkM:)
-
 # Configurando ambiente de desenvolvimento (JDK)
 
 ----
