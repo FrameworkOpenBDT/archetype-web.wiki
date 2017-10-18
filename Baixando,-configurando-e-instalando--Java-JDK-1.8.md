@@ -115,53 +115,56 @@
 
   4° Passo: No grid "variáveis do sistema" clique em "novo":
 
-   "**![]()**"
+   "**![janela_variaveis_de_ambiente_clique_em_novo.png](janela_variaveis_de_ambiente_clique_em_novo.png)**"
   
   Então sera aberta a janela para criação de uma nova variável:
    
-   "**![]()**" 
+   "**![janela_nova_variavel_de_ambiente.png](janela_nova_variavel_de_ambiente.png)**" 
   
   5° Passo: No campo "nome da variável" Iremos colocar "JAVA_HOME", no campo "valor da variável"  você ira colocar o 
   caminho da instalação do seu jdk (Obs: se você esta seguindo todo nosso tutorial até aqui o caminho da instalação será 
   em C:\Program Files\Java\{versão do java este ultimo nível das pastas e geralmente o nome com o numero da versão que  
   estará sendo instalada em sua máquina}) o meu ficou assim:
 
-   "**![]()**"
+   "**![java_home.png](java_home.png)**"
 
+   Então clique em "ok" para salvar sua variável de sistema:
 
-  6° Passo: No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma).
+   "**![java_home_clique_em_ok.png](java_home.png)**"
 
-   
+  6° Passo: No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma):
 
-  Click em editar
+   "**![variavel_path_selecionada.png](variavel_path_selecionada.png)**"
 
-   "**![]()**"
+  Clique em editar:
 
-  Então sera aberta a tela de edição
+   "**![variavel_path_selecionada_clique_em_editar.png](variavel_path_selecionada_clique_em_editar.png)**"
 
-   "**![]()**"
+  Então sera aberta a tela de edição:
 
-  7° Passo: No campo "valor da variável" navegue até o final dos valores nela escritos caso o ultimo caractere do valora 
-  da variável não seja um ";" ponto e vírgula adicione o ";" e então comece a escrever após ele, digite os seguintes 
-  valores "%JAVA_HOME%\bin;%JAVA_HOME%\lib;" , após digitado deverá ficar como na imagem abaixo.
+   "**![variavel_path_tela_de_edicao.png](variavel_path_tela_de_edicao.png)**"
 
-   "**![]()**"
+  7° Passo: No campo "valor da variável" navegue até o final dos valores nela escritos caso o ultimo caractere do "valor 
+  da variável" não seja um ";" adicione o ";" e então comece a escrever após ele, digite os seguintes valores 
+  "%JAVA_HOME%\bin;%JAVA_HOME%\lib;" , após digitado deverá ficar como na imagem abaixo.
+
+   "**![variavel_path_com_valores_java_ja_adicionados.png](variavel_path_com_valores_java_ja_adicionados.png)**"
 
   Então clique em "OK" para salvar a configuração da sua "path".
 
-   "**![]()**"
+   "**![variavel_path_com_valores_java_ja_adicionados_clique_em_ok.png](variavel_path_com_valores_java_ja_adicionados_clique_em_ok.png)**"
 
   Então Clique em "OK" para sair.
 
-   "**![]()**"
+   "**![variaveis_de_ambiente_clique_em_ok.png](variaveis_de_ambiente_clique_em_ok.png)**"
 
   Então Clique em "OK" para sair.
 
-   "**![]()**"
+   "**![propriedades_do_sistema_clique_em_ok.png](propriedades_do_sistema_clique_em_ok.png)**"
 
   Então Clique em "x" para fechar o "Panela de Sistema".
 
-   "**![]()**"
+   "**![painel_de_sistema_click_em_fechar.png](painel_de_sistema_click_em_fechar.png)**"
 
 ----
 
@@ -171,24 +174,24 @@
 
   1° Passo: Abra o menu iniciar :
 
-   "**![]()**"
+   "**![menu_iniciar_windows.png](menu_iniciar_windows.png)**"
 
   Na barra de pesquisa digite "CMD" e então Clique no "CMD". 
 
-   "**![]()**"
+   "**![menu_aberto_digitando_e_abrindo_cmd.png](menu_aberto_digitando_e_abrindo_cmd.png)**"
 
   Então ira abir o Prompt de comandos do Windows.
 
-   "**![]()**"
+   "**![prompt_de_comandos_aberto.png](prompt_de_comandos_aberto.png)**"
 
   2° Passo: Digite no CMD "javac - version" a seguinte mensagem devera ser exibida , " java version '{a versão do java que 
   você instalou}' ":
 
-   "**![]()**"
+   "**![teste_javac_cmd.png](teste_javac_cmd.png)**"
    
   3° Passo: Digite no CMD "java -version" a seguinte mensagem devera ser exibida , "java version "a versão que você instalou" Java(TM) SE Runtime Environment (build a versão que você instalou)
           Java HotSpot(TM) Client VM (build 25.numero da release-b01, mixed mode, sharing)":
 
-   "**![]()**"
+   "**![teste_java_cmd.png](teste_java_cmd.png)**"
 ----
 ----
