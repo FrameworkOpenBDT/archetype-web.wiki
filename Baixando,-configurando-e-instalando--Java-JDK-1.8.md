@@ -1,11 +1,11 @@
-[![seta 2 element.jpg](https://bitbucket.org/repo/jAo4pj/images/1623246559-seta%202%20element.jpg)](./Framework BDT RSI Versão 2.1)
+![seta](https://bitbucket.org/repo/jAo4pj/images/1623246559-seta%202%20element.jpg)(./Framework BDT RSI Versão 2.1)
 
 ----
 
 ----
 
 
-#Configurando ambiente de desenvolvimento java (JDK)
+#Configurando ambiente de desenvolvimento (JDK)
 
 ----
 
