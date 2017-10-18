@@ -24,11 +24,6 @@
 
    Após realizar o passo de clonagem e download do archetype com sucesso, iremos realizar a instalação do archetype, para instalar o archetype que você baixou clique [[aqui | instalação do Archetype]] e vá para o nosso tutorial de instalação do archetype. 
 
-
-vai para o novo = execute os comandos "**cd pasta_repositorio_clonado_do_archetype**", dentro desta pasta execute o comando "**mvn clean install -DskipTests=true**".
-
-vai para o novo = Isso ira instalar o archetype em seu catalogo local.
-
 ## Reutilização do archetype
    
    (Obs: Esta parte e opcional caso não queira vela pode pula-la).
