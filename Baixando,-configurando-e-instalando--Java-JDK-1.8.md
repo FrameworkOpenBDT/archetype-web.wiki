@@ -15,7 +15,7 @@ Para ir direto a página de download do Kit Java clique neste link :
 
 Estando na página de download que deverá ser parecida com a da imagem abaixo:
 
-![imagem da pagina de dowload inicial .png](https://bitbucket.org/repo/jAo4pj/images/3145787257-imagem%20da%20pagina%20de%20dowload%20inicial%20.png)
+"**![imagem_da_pagina_de_dowload_Java_JDK .png]()**"
 
 
 
