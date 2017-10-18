@@ -8,68 +8,58 @@
 
 ## INICIANDO AS CONFIGURAÇÕES
 
-### Download
+ ### Download
 
-Para ir direto a página de download do Kit Java clique neste link : 
-[__java JDK download__](http://www.oracle.com/technetwork/pt/java/javase/downloads/index.html)
+  Para ir direto a página de download do Kit Java clique neste link : 
+  [__java JDK download__](http://www.oracle.com/technetwork/pt/java/javase/downloads/index.html)
 
-Estando na página de download que deverá ser parecida com a da imagem abaixo:
+  Estando na página de download que deverá ser parecida com a da imagem abaixo:
 
-"**![imagem_da_pagina_de_dowload_Java_JDK.png]()**"
+   "**![imagem_da_pagina_de_dowload_Java_JDK.png]()**"
 
-Selecione o download do kit Java Platform (JDK) 8u111 / 8u112:
+  Selecione o download do kit Java Platform (JDK) 8u111 / 8u112:
 
-"**![selecionar_aqui_o_botao_download_JDK.png]()**"
+   "**![selecionar_aqui_o_botao_download_JDK.png]()**"
 
-Então está página ou uma semelhante a está ira carregar:
+  Então está página ou uma semelhante a está ira carregar:
 
-"**![pagina_optional_para_downloads.png]()**"
+   "**![pagina_optional_para_downloads.png]()**"
 
-Em "**Java SE Development Kit 8u144**" você ira aceitar os termos da licença **Accept License Agreement**:
+  Na primeira tabela que carregar com as versões dos JDK'S você irá aceitar os termos da licença **Accept License 
+  Agreement**:
 
-![aceito os termos da oracle software.png](https://bitbucket.org/repo/jAo4pj/images/1665162825-aceito%20os%20termos%20da%20oracle%20software.png)
+  (Obs: as releases se atualizam constantemente a deste tutorial e a 144 mas você poderá baixar qualquer versão do JDK 
+  java 8, **__desde que a versão seja compatível com seus sistema operacional consulte sua versão e modelo de sistema 
+  operacional antes de prosseguir__**)
 
+   "**![aceito_os_termos_da_oracle_software_JDK.png]()**"
 
-Com os termos aceitos você deverá selecionar o quite correspondente a seu sistema operacional caso não tenha total certeza qual a arquitetura de seu Sistema Operacional clique [aqui](./Versão do meu SO Windows) e aprenda como saber a versão do seu windows.
+  Com os termos aceitos você deverá selecionar o quite correspondente a seu sistema operacional windows, linux, etc. 32, 
+  64 bits e etc:
 
-*imagem de download de quite para windows 32 bits*
+   "**![Download_java_JDK_32_para_windows.png]()**"
 
-![windows version my 32 bits.png](https://bitbucket.org/repo/jAo4pj/images/2015965113-windows%20version%20my%2032%20bits.png)
-
-----
-
-### Instalação
+ ### Instalação
  
-1° Passo: localize o .exe do java que você baixou (provavelmente estará na pasta Downloads caso não esteja clique [aqui](./Encontrando meus arquivos baixados pelo navegador) e aprenda como visualizar os downloads feitos pelo seu navegar e os caminhos dos arquivos baixados).
+  1° Passo: localize o .exe do java que você baixou (__provavelmente estará na pasta Downloads__):
 
-![pasta de download.png](https://bitbucket.org/repo/jAo4pj/images/2088741752-pasta%20de%20download.png)
+   "**![exe_do_java_jdk_pasta_de_dowloads.png]()**"
 
+  2° Passo: Recorte para a pasta de usuário público de seu computador (__sugestão na pasta de usuário publico crie uma 
+  pasta chamada java e cole o .exe dentro desta pasta, isso ajuda na organização do seu ambiente de trabalho__):
 
+   "**![exe_do_java_jdk_pasta_usuario_publico_pasta_java.png]()**"
 
+  3° Passo: Click com o botão direito do mouse sobre o .exe e o execute como administrador:
+   
+   "**![exe_do_java_jdk_executando_como_adm.png]()**"
 
-2° Passo: Recorte para a pasta de usuário público de seu computador (sugestão na pasta de usuário publico crie uma pasta chamada java e cole o .exe dentro desta pasta, isso ajuda na organização do seu ambiente de trabalho).
+  4° Passo: Está e a pagina inicial do instalador JDK Click em next:
 
-![exe dentro de uma pasta no usuario publico.png](https://bitbucket.org/repo/jAo4pj/images/4175344030-exe%20dentro%20de%20uma%20pasta%20no%20usuario%20publico.png)
+   "**![instalador_JDK_pagina_inicial.png]()**"
 
-
-
-
-
-3° Passo: Click com o botão direito do mouse sobre o .exe e o execute como administrador.
-
-![executando como adm.png](https://bitbucket.org/repo/jAo4pj/images/3599960989-executando%20como%20adm.png)
-
-
-
-
-4° Passo: Está e a pagina inicial do instalador JDK Click em next.
-
-![pagina inicial do instalador  jdk.png](https://bitbucket.org/repo/jAo4pj/images/1178316531-pagina%20inicial%20do%20instalador%20%20jdk.png)
-
-
-
-
-5° Passo: Estas são algumas features opcionais não iremos mexer em nenhuma delas pois queremos utilizar todos estes maravilhosos recursos, click em next.
+  5° Passo: Estas são algumas features opcionais não iremos mexer em nenhuma delas pois queremos utilizar todos os 
+  recursos, click em next:
 
 ![features clicar em next.png](https://bitbucket.org/repo/jAo4pj/images/4164395327-features%20clicar%20em%20next.png)
  
