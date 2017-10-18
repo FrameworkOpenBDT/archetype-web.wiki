@@ -19,11 +19,11 @@
 
   Selecione o download do kit Java Platform (JDK) 8u111 / 8u112:
 
-   "**![selecionar_aqui_o_botao_download_JDK.png]()**"
+   "**![selecionar_aqui_o_botao_download_JDK.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/selecionar_aqui_o_botao_download_JDK.png)**"
 
   Então está página ou uma semelhante a está ira carregar:
 
-   "**![pagina_optional_para_downloads.png]()**"
+   "**![pagina_optional_para_downloads.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pagina_optional_para_downloads.png)**"
 
   Na primeira tabela que carregar com as versões dos JDK'S você irá aceitar os termos da licença **Accept License 
   Agreement**:
@@ -32,12 +32,12 @@
   java 8, **__desde que a versão seja compatível com seus sistema operacional consulte sua versão e modelo de sistema 
   operacional antes de prosseguir__**)
 
-   "**![aceito_os_termos_da_oracle_software_JDK.png]()**"
+   "**![aceito_os_termos_da_oracle_software_JDK.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/aceito_os_termos_da_oracle_software_JDK.png)**"
 
   Com os termos aceitos você deverá selecionar o quite correspondente a seu sistema operacional windows, linux, etc. 32, 
   64 bits e etc:
 
-   "**![Download_java_JDK_32_para_windows.png]()**"
+   "**![Download_java_JDK_32_para_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Download_java_JDK_32_para_windows.png)**"
 
 ----
 
@@ -45,36 +45,36 @@
  
   1° Passo: localize o .exe do java que você baixou (__provavelmente estará na pasta Downloads__):
 
-   "**![exe_do_java_jdk_pasta_de_dowloads.png]()**"
+   "**![exe_do_java_jdk_pasta_de_dowloads.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/exe_do_java_jdk_pasta_de_dowloads.png)**"
 
   2° Passo: Recorte para a pasta de usuário público de seu computador (__sugestão na pasta de usuário publico crie uma 
   pasta chamada java e cole o .exe dentro desta pasta, isso ajuda na organização do seu ambiente de trabalho__):
 
-   "**![exe_do_java_jdk_pasta_usuario_publico_pasta_java.png]()**"
+   "**![exe_do_java_jdk_pasta_usuario_publico_pasta_java.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/exe_do_java_jdk_pasta_usuario_publico_pasta_java.png)**"
 
   3° Passo: Click com o botão direito do mouse sobre o .exe e o execute como administrador:
    
-   "**![exe_do_java_jdk_executando_como_adm.png]()**"
+   "**![exe_do_java_jdk_executando_como_adm.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/exe_do_java_jdk_executando_como_adm.png)**"
 
   4° Passo: Está e a pagina inicial do instalador JDK Click em next:
 
-   "**![instalador_JDK_pagina_inicial.png]()**"
+   "**![instalador_JDK_pagina_inicial.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/instalador_JDK_pagina_inicial.png)**"
 
   5° Passo: Estas são algumas features opcionais não iremos mexer em nenhuma delas pois queremos utilizar todos os 
   recursos, click em next:
 
-   "**![instalador_JDK_pagina_features.png]()**"
+   "**![instalador_JDK_pagina_features.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/instalador_JDK_pagina_features.png)**"
  
   6° Passo: Nesta parte temos a chance de alterar o local da instalação por padrão sempre colocaremos em C:\Program 
   Files\Java\{versão do java este ultimo nível das pastas e geralmente o nome com o numero da versão que estará sendo 
   instalada em sua máquina} (geralmente não precisamos setar este caminho ele por padrão) click em próximo:
 
-   "**![instalador_JDK_pagina_caminho_da_instalacao.png]()**"
+   "**![instalador_JDK_pagina_caminho_da_instalacao.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/instalador_JDK_pagina_caminho_da_instalacao.png)**"
 
   7° Passo: Aguarde o carregamento, java pode levar uma relevante quantidade de tempo para ser instalado quando a 
   instalação for finalizada com sucesso aparecera a seguinte tela pode apenas __clicar em close__:
 
-   "**![instalador_JDK_pagina_de_sucesso_na_instalacao.png]()**"
+   "**![instalador_JDK_pagina_de_sucesso_na_instalacao.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/instalador_JDK_pagina_de_sucesso_na_instalacao.png)**"
 
 ----
 
@@ -95,23 +95,23 @@
 
   1° Passo: abra o "Painel do Sistema" (* dica Acione as teclas "**windows+pause/break**" *): 
 
-   "**![painel_de_sistema.png]()**"
+   "**![painel_de_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/painel_de_sistema.png)**"
 
   2° Passo: Clique em "configurações avançadas do sistema":
    
-   "**![configuracoes_avancadas_do_sistema.png]()**"
+   "**![configuracoes_avancadas_do_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/configuracoes_avancadas_do_sistema.png)**"
 
   Então se abrira Abrira a janela de "propriedades do sistema":
 
-   "**![propriedades_do_sistema.png]()**"
+   "**![propriedades_do_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/propriedades_do_sistema.png)**"
 
   3° Passo: Click em "variáveis de ambiente":
 
-   "**![clique_em_variaveis_de_ambiente.png]()**"
+   "**![clique_em_variaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/clique_em_variaveis_de_ambiente.png)**"
 
   Então se abria uma pequena janela para a configurações das variáveis:
 
-   "**![janela_de_vairaveis_de_ambiente.png]()**"
+   "**![janela_de_vairaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_de_vairaveis_de_ambiente.png)**"
 
   4° Passo: No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma).
 
