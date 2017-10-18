@@ -1,4 +1,4 @@
-#Configurando ambiente de desenvolvimento (JDK)
+Configurando ambiente de desenvolvimento (JDK)
 
 ----
 
