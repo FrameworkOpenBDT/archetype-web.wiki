@@ -1,16 +1,14 @@
 # Configurando ambiente de desenvolvimento (JDK)
-![dhfsigsadggweg](https://avatars0.githubusercontent.com/u/32463682?s=400&u=48f935d4d8d4736543b6de5aeea00ac1e15ae719&v=4)
+
 ## Introdução
 
  Java é uma linguagem de programação orientada a objetos que utiliza os conceitos de maquina virtual (JVM) e bytecode para gerar códigos 100% portáveis, dado sua robustez e segurança entre outros vários atributos java conquistou o mercado e atualmente é a linguagem mais utilizada nas mais variadas aplicações.
 
 ----
 
-## INICIANDO AS CONFIGURAÇÕES ##
+## INICIANDO AS CONFIGURAÇÕES
 
-Agora já possuímos uma noção do que é Java, então vamos iniciar as configurações do nosso ambiente de trabalho.
-
-###Download
+### Download
 
 Para ir direto a página de download do Kit Java clique neste link : 
 [__java JDK download__](http://www.oracle.com/technetwork/pt/java/javase/downloads/index.html)
