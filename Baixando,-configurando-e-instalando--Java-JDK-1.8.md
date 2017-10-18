@@ -15,7 +15,7 @@
 
   Estando na página de download que deverá ser parecida com a da imagem abaixo:
 
-   "**![imagem_da_pagina_de_dowload_Java_JDK.png]()**"
+   "**![imagem_da_pagina_de_dowload_Java_JDK.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/imagem_da_pagina_de_dowload_Java_JDK.png)**"
 
   Selecione o download do kit Java Platform (JDK) 8u111 / 8u112:
 
