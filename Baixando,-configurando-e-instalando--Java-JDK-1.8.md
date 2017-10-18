@@ -113,7 +113,16 @@
 
    "**![janela_de_vairaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_de_vairaveis_de_ambiente.png)**"
 
-  4° Passo: No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma).
+  4° Passo: No grid "variáveis do sistema" clique em "novo":
+
+   "**![]()**"
+  
+  Então sera aberta a janela para criação de uma nova variável:
+   
+   "**![]()**" 
+  
+  5° Passo: No campo "nome da variável" Iremos colocar "JAVA_HOME", 
+  6° Passo: No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma).
 
    "**![]()**"
 
