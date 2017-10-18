@@ -15,32 +15,38 @@
 
 ## Baixando o archetype para nosso repositório local
 
-   Iremos começar clonando um repositório GIT em nossa máquina,
-   (Obs: recomendamos que por motivos de boas praticas crie um diretório no caminho **C:\User\{seu.usuario}\Archetype**).
+   Agora que já configuramos todas os pré requisitos de acordo com os padrões acima podemos seguir para os próximos passos 
+   do tutorial.
+   Iremos começar clonando o repositório GIT do archetype em nossa máquina,
+   (Obs: altamente recomandavel que para manter os padrões de organização crie um diretório no caminho **C:\User\
+   {seu.usuario}\Archetype** , e dentro dele realize a clonagem de nosso repositório).
 
-   Para continuar com a clonagem do repositório e download do archetype click [[aqui | Baixando o archetype para nosso repositório local]].
+   Para continuar com a clonagem do repositório e download do archetype click [[aqui | Baixando o archetype para nosso 
+   repositório local]].
 
 ## Instalação
 
-   Após realizar o passo de clonagem e download do archetype com sucesso, iremos realizar a instalação do archetype, para instalar o archetype que você baixou clique [[aqui | instalação do Archetype]] e vá para o nosso tutorial de instalação do archetype. 
+   Após realizar o passo de clonagem e download do archetype com sucesso, iremos realizar a instalação do archetype em nosso catalogo local, para instalar o archetype que você baixou clique [[aqui | instalação do Archetype]] e vá para o nosso tutorial de instalação do archetype. 
 
 ## Reutilização do archetype
    
    (Obs: Esta parte e opcional caso não queira vela pode pula-la).
-   Para que você possa reutilizar o archetype em outras máquinas sem precisar baixá-lo novamente da web, exclua a pasta 
-   "*target*" que foi gerada durante a instalação dentro da pasta do repositório clonado.
-   (Obs: se você está seguindo nosso tutorial ate aqui provavelmente sua target estará dentro do caminho **C:\User\
+   Durante o processo de instalação foi gerada uma pasta "*target*" dentro da pasta do repositório clonado, Para que você 
+   possa reutilizar o archetype em outras máquinas sem precisar baixá-lo novamente da web, exclua a pasta 
+   "*target*".
+   (Obs: se você está seguindo nosso tutorial ate aqui sua target estará dentro do caminho **C:\User\
    {seu.usuario}\Archetype\Archetype**)
 
 ## Criação do projeto via archetype
 
-   Agora que configuramos todos os pré requisitos baixamos e instalamos corretamente o archetype iremos iniciar a geração 
-   de nosso [[primeiro projeto com o archetype OpenBDT | gerando meu primeiro projeto com o archetype OpenBDT ]].
+   Agora que configuramos todos os pré requisitos, baixamos e instalamos corretamente o archetype em nosso catalogo local 
+   iremos iniciar a geração de nosso [[primeiro projeto com o archetype OpenBDT | gerando meu primeiro projeto com o 
+   archetype OpenBDT ]].
 
 ## Importando o projeto no eclipse 
 
-   Com sua ide descompactada e aberta na workspace indicada por nossos tutoriais vá para a pagina inicial do eclipse 
-   aberto e inicie os passos abaixo.
+   Com sua eclipse ide descompactada, e aberta na workspace indicada por nossos tutoriais, vá para a pagina inicial do 
+   eclipse ide aberto e inicie os passos abaixo.
   
    * Clique em "**file**".
    * Clique em "**import**".
