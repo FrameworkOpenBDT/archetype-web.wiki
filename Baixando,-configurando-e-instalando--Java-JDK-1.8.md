@@ -4,8 +4,6 @@
 
  Java é uma linguagem de programação orientada a objetos que utiliza os conceitos de maquina virtual (JVM) e bytecode para gerar códigos 100% portáveis, dado sua robustez e segurança entre outros vários atributos java conquistou o mercado e atualmente é a linguagem mais utilizada nas mais variadas aplicações.
 
-----
-
 ## INICIANDO AS CONFIGURAÇÕES
 
  ### Download
@@ -61,31 +59,18 @@
   5° Passo: Estas são algumas features opcionais não iremos mexer em nenhuma delas pois queremos utilizar todos os 
   recursos, click em next:
 
-![features clicar em next.png](https://bitbucket.org/repo/jAo4pj/images/4164395327-features%20clicar%20em%20next.png)
+   "**![instalador_JDK_pagina_features.png]()**"
  
+  6° Passo: Nesta parte temos a chance de alterar o local da instalação por padrão sempre colocaremos em C:\Program 
+  Files\Java\{versão do java este ultimo nível das pastas e geralmente o nome com o numero da versão que estará sendo 
+  instalada em sua máquina} (geralmente não precisamos setar este caminho ele por padrão) click em próximo:
 
+   "**![instalador_JDK_pagina_caminho_da_instalacao.png]()**"
 
+  7° Passo: Aguarde o carregamento, java pode levar uma relevante quantidade de tempo para ser instalado quando a 
+  instalação for finalizada com sucesso aparecera a seguinte tela pode apenas __clicar em close__:
 
-6° Passo: Nesta parte podemos alterar o local da instalação por padrão sempre colocaremos em C:\Program Files\Java\jre1.8.0_144 (geralmente não precisamos setar este caminho ele por padrão) click em próximo.
-
-![caminho da instalacao nao alterar.png](https://bitbucket.org/repo/jAo4pj/images/1612732477-caminho%20da%20instalacao%20nao%20alterar.png)
-
-
-
-
-
-7° Passo: Aguarde o carregamento, java pode levar uma relevante quantidade de tempo para ser instalado quando a instalação for finalizada com sucesso aparecera a seguinte tela :
-
-![apenas click em closed.png](https://bitbucket.org/repo/jAo4pj/images/282685849-apenas%20click%20em%20closed.png)
-
-
-
-
-Click em close.
-
-
-
-Parabéns agora você tem o java instalado em sua máquina, porém as configurações ainda não se consumaram, continue seguindo nosso tutorial.
+   "**![instalador_JDK_pagina_de_sucesso_na_instalacao.png]()**"
 
 ----
 
