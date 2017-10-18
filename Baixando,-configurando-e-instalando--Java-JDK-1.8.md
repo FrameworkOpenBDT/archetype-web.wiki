@@ -130,7 +130,7 @@
 
    Então clique em "ok" para salvar sua variável de sistema:
 
-   "**![java_home_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/java_home.png)**"
+   "**![java_home_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/java_home_clique_em_ok.png)**"
 
   6° Passo: No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma):
 
