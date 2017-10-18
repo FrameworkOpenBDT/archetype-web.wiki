@@ -1,5 +1,6 @@
 # Configurando ambiente de desenvolvimento (JDK)
 
+![sa](https://avatars0.githubusercontent.com/u/32463682?s=400&u=48f935d4d8d4736543b6de5aeea00ac1e15ae719&v=4)
 ----
 
 ## Introdução
