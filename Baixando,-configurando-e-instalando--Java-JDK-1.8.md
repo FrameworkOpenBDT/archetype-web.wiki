@@ -189,10 +189,12 @@
 
    "**![teste_javac_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/teste_javac_cmd.png)**"
    
-  3° Passo: Digite no CMD "java -version" a seguinte mensagem devera ser exibida , "java version "a versão que você instalou" Java(TM) SE Runtime Environment (build a versão que você instalou)
+  3° Passo: Digite no CMD "java -version" a seguinte mensagem devera ser exibida , "java version "a versão que você 
+  instalou" Java(TM) SE Runtime Environment (build a versão que você instalou)
           Java HotSpot(TM) Client VM (build 25.numero da release-b01, mixed mode, sharing)":
 
    "**![teste_java_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/teste_java_cmd.png)**"
 
+  Caso você tenha tido sucesso até aqui parabéns o java foi instalado com sucesso em sua máquina.
 ----
 ----
