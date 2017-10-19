@@ -15,7 +15,7 @@
 
 ## Baixando o archetype para nosso repositório local
 
-   Agora que já configuramos todas os pré requisitos de acordo com os padrões acima podemos seguir para os próximos passos do tutorial.
+   Agora que já configuramos todos os pré requisitos de acordo com os padrões acima podemos seguir para os próximos passos do tutorial.
    Iremos começar clonando o repositório GIT do archetype em nossa máquina,(Obs: altamente recomandavel que para manter os padrões de organização crie um diretório no caminho **C:\User\{seu.usuario}\Archetype** , e dentro dele realize a clonagem de nosso repositório).
 
    Para continuar com a clonagem do repositório e download do archetype clique no link abaixo:
