@@ -21,8 +21,8 @@
    (Obs: altamente recomandavel que para manter os padrões de organização crie um diretório no caminho **C:\User\
    {seu.usuario}\Archetype** , e dentro dele realize a clonagem de nosso repositório).
 
-   Para continuar com a clonagem do repositório e download do archetype click [[ aqui | Baixando o archetype para nosso 
-   repositório local ]].
+   Para continuar com a clonagem do repositório e download do archetype clique no link abaixo:
+   * [[ Baixando o archetype para nosso repositório local | Baixando o archetype para nosso repositório local ]].
 
 ## Instalação
 
