@@ -137,7 +137,73 @@
 
    "**![variavel_maven_opts_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_maven_opts_configurada_corretamente_clique_em_ok.png)**"
 
-  Agora Ache a variável **path** e a selecione.
+  No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma):
+
+   "**![variavel_path_selecionada.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_selecionada.png)**"
+
+  Clique em editar:
+
+   "**![variavel_path_selecionada_clique_em_editar.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_selecionada_clique_em_editar.png)**"
+
+  Então sera aberta a tela de edição:
+
+   "**![variavel_path_tela_de_edicao.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_tela_de_edicao.png)**"
+
+  No campo "valor da variável" navegue até o final dos valores nela escritos caso o ultimo caractere do "valor 
+  da variável" não seja um ";" adicione o ";" e então comece a escrever após ele, digite os seguintes valores 
+  "%M2%\bin;", veja o exemplo abaixo.
+
+   "**![variavel_path_com_valor_M2_ja_adicionado.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_com_valor_M2_ja_adicionado.png)**"
+
+  Então clique em "OK" para salvar a configuração da sua "path".
+
+   "**![variavel_path_com_valor_M2_ja_adicionado_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_com_valor_M2_ja_adicionado_clique_em_ok.png)**"
+
+  Então Clique em "OK" para sair.
+
+   "**![variaveis_de_ambiente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variaveis_de_ambiente_clique_em_ok.png)**"
+
+  Então Clique em "OK" para sair.
+
+   "**![propriedades_do_sistema_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/propriedades_do_sistema_clique_em_ok.png)**"
+
+  Então Clique em "x" para fechar o "Panela de Sistema".
+
+   "**![painel_de_sistema_click_em_fechar.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/painel_de_sistema_click_em_fechar.png)**"
+
+----
+
+ ### Iniciando teste de configuração
+
+  Agora iniciar o teste para verificarmos se nosso ambiente java está devidamente configurado.
+
+  1° Passo: Abra o menu iniciar :
+
+   "**![menu_iniciar_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/menu_iniciar_windows.png)**"
+
+  Na barra de pesquisa digite "CMD" e então Clique no "CMD". 
+
+   "**![menu_aberto_digitando_e_abrindo_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/menu_aberto_digitando_e_abrindo_cmd.png)**"
+
+  Então ira abir o Prompt de comandos do Windows.
+
+   "**![prompt_de_comandos_aberto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/prompt_de_comandos_aberto.png)**"
+
+  2° Passo: Digite no CMD "javac - version" a seguinte mensagem devera ser exibida , " java version '{a versão do java que 
+  você instalou}' ":
+
+   "**![teste_javac_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/teste_javac_cmd.png)**"
+   
+  3° Passo: Digite no CMD "java -version" a seguinte mensagem devera ser exibida , "java version "a versão que você 
+  instalou" Java(TM) SE Runtime Environment (build a versão que você instalou)
+          Java HotSpot(TM) Client VM (build 25.numero da release-b01, mixed mode, sharing)":
+
+   "**![teste_java_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/teste_java_cmd.png)**"
+
+  Caso você tenha tido sucesso até aqui parabéns o java foi instalado com sucesso em sua máquina.
+
+----
+-
 
    "**![14 select variavel path.png](https://bitbucket.org/repo/jAo4pj/images/3737387661-14%20select%20variavel%20path.png)**"
 
