@@ -1,5 +1,25 @@
+# Introdução
 
+O maven guarda todos os seus archetype's em um catalogo local em uma pasta padrão por usuário por isso para usar o archetype do OpenBDT não adianta só baixá-lo também precisamos instalá-lo em nosso catalogo.
 
-vai para o novo = execute os comandos "**cd pasta_repositorio_clonado_do_archetype**", dentro desta pasta execute o comando "**mvn clean install -DskipTests=true**".
+# Iniciando a instalação
 
-vai para o novo = Isso ira instalar o archetype em seu catalogo local.
+Entre dentro do diretório Archetype que você clonou dentro da sua pasta archetype na área de trabalho.
+
+você achara nele arquivos iguais aos da imagem abaixo.
+
+"**![entrando_dentro_do_diretorio_git_que_foi_clonado.png](entrando_dentro_do_diretorio_git_que_foi_clonado.png)**"
+
+estando ja dentro do diretório segure o shift e clique com o botão direito do mouse e clique em abrir git bash here 
+
+"**![cliicando_com_o_direito_do_moouse_e_abrindo_o_git_bash_para_instalacao.png](cliicando_com_o_direito_do_moouse_e_abrindo_o_git_bash_para_instalacao.png)**"
+
+Então o terminal ira se abrir
+
+"**[terminal_aberto-dentro_do_repositorio_master_que_foi_clonado.png](terminal_aberto-dentro_do_repositorio_master_que_foi_clonado.png)**"
+
+então digite no terminal o comando mvn install para instalar o archetype tecle enter , e espere que apareça uma mensagem de sucesso.
+
+"**[executando_comando_de_instalacao_e_obtendo_sucesso_para_o_archetype.png](executando_comando_de_instalacao_e_obtendo_sucesso_para_o_archetype.png)**"
+
+caso a mensagem de sucesso acima tenha aparecido parabéns você já possui o OpenBDT como um dos seus archetype's de projeto.
