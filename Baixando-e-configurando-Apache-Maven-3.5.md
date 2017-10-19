@@ -20,15 +20,15 @@
 
   Página inicial de download do maven:
    
-   "**![Apache_maven_pagina_inicial_de_download.png](Apache_maven_pagina_inicial_de_download.png)**"
+   "**![Apache_maven_pagina_inicial_de_download.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Apache_maven_pagina_inicial_de_download.png)**"
    
   Iremos selecionar o servidor do qual desejamos realizar o download(Obs: você pode baixar de qualquer servidor sem problemas porém recomendamos que escolha o servidor mais próximo a sua localidade).
 
-   "**![escolhendo_o_servidor_mais_proximo_para_baixar_maven.png](escolhendo_o_servidor_mais_proximo_para_baixar_maven.png)**"
+   "**![escolhendo_o_servidor_mais_proximo_para_baixar_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/escolhendo_o_servidor_mais_proximo_para_baixar_maven.png)**"
 
   Então agora que estamos na pagina certa de download iremos fazer o download dos binários e do source code ou simplesmente src. 
 
-   "**![baixando_maven_binarios_e_fonts.png](baixando_maven_binarios_e_fonts.png)**"
+   "**![baixando_maven_binarios_e_fonts.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/baixando_maven_binarios_e_fonts.png)**"
 
   Com o download concluído nós seguiremos com o tutorial é importante que você esteja prestado muita atenção.
 
@@ -38,23 +38,23 @@
 
  Com o download já concluído localize os arquivos zipados do maven (provavelmente estarão na pasta download).
 
-  "**![maven_arquivos_zipados_pasta_download.png](maven_arquivos_zipados_pasta_download.png)**"
+  "**![maven_arquivos_zipados_pasta_download.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/maven_arquivos_zipados_pasta_download.png)**"
 
   Recorte (ctrl+x) os dois arquivos zipados da pasta de download e os cole (ctrl+v) para o usuário publico. 
 
-   "**![binarios_e_fonts_na_pasta_de_usuario_publico_apache_maven.png](binarios_e_fonts_na_pasta_de_usuario_publico_apache_maven.png)**"
+   "**![binarios_e_fonts_na_pasta_de_usuario_publico_apache_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/binarios_e_fonts_na_pasta_de_usuario_publico_apache_maven.png)**"
 
   Recomendamos que crie uma pasta com o nome maven e arraste os dois arquivos zipados para dentro dela.
 
-   "**![arquivos_arrastados_para_dentro_da_pasta_maven.png](arquivos_arrastados_para_dentro_da_pasta_maven.png)**"
+   "**![arquivos_arrastados_para_dentro_da_pasta_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/arquivos_arrastados_para_dentro_da_pasta_maven.png)**"
 
   Neste primeiro momento iremos descompactar apenas os binários, clique com o botão direito do mouse sobre os binários e depois clique em **extract Here**.
 
-   "**![descompactando_os_binarios_apache_mvn_pasta_publica.png](descompactando_os_binarios_apache_mvn_pasta_publica.png)**"
+   "**![descompactando_os_binarios_apache_mvn_pasta_publica.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/descompactando_os_binarios_apache_mvn_pasta_publica.png)**"
 
   Então a seguinte pasta irá surgir descompactada. 
 
-   "**![pasta_extraida_apache_maven_binarios_zip.png](pasta_extraida_apache_maven_binarios_zip.png)**"
+   "**![pasta_extraida_apache_maven_binarios_zip.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pasta_extraida_apache_maven_binarios_zip.png)**"
 
   Agora com os binários descompactados no local correto podemos prosseguir no tutorial, boa leitura.
 
