@@ -26,7 +26,8 @@
 
 ## Instalação
 
-   Após realizar o passo de clonagem e download do archetype com sucesso, iremos realizar a instalação do archetype em nosso catalogo local, para instalar o archetype que você baixou clique [[ aqui | instalação do Archetype ]] e vá para o nosso tutorial de instalação do archetype. 
+   Após realizar o passo de clonagem e download do archetype com sucesso, iremos realizar a instalação do archetype em nosso catalogo local, para instalar o archetype que você baixou clique o link abaixo:
+  * [[ instalação do Archetype | instalação do Archetype ]].
 
 ## Reutilização do archetype
    
@@ -40,8 +41,7 @@
 ## Criação do projeto via archetype
 
    Agora que configuramos todos os pré requisitos, baixamos e instalamos corretamente o archetype em nosso catalogo local 
-   iremos iniciar a geração de nosso [[ primeiro projeto com o archetype OpenBDT | gerando meu primeiro projeto com o 
-   archetype OpenBDT ]].
+   iremos iniciar a geração de nosso [[ primeiro projeto com o archetype OpenBDT | gerando meu primeiro projeto com o archetype OpenBDT ]].
 
 ## Importando o projeto no eclipse 
 
