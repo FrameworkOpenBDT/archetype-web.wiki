@@ -64,6 +64,11 @@
 
   Agora iremos configurar as variáveis **path**, estas variáveis são do sistema que configuramos para facilitar o uso de ferramentas no nosso dia a dia, o **maven** precisa ter suas **path's** configuradas de maneira adequada para proporcionar a nós mais produtividade.
 
+  Primeiro iremos copiar a pasta maven que descompactamos para o caminho padrão de nossos programas, vá até a pasta no caminho C:\User\publico\maven\{aqui vai o nome da pasta maven que você descompactou}, copie toda a pasta descompactada para dentro do caminho C:\arquivos de programas\  , deste modo a pasta maven ficara no mesmo nível da pasta java confira na imagem abaixo como tudo deve ficar ao final do procedimento: 
+   "**![como_o_maven_deve_ficar_no_disco_local_c.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/como_o_maven_deve_ficar_no_disco_local_c.png)**"
+  
+  Agora que o maven esta na pasta que precisamos iremos começar a configurar as path's.
+
   Abra o painel de sistema __windows + pause break__
 
    "**![painel_de_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/painel_de_sistema.png)**"
@@ -92,17 +97,48 @@
 
    "**![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)**" 
 
-  Então nos campos **Nome da variável** e **Valor da variável** escreve respectivamente **M2_HOME** e **caminho da pasta do Maven** (obs: o caminho deve estar um nível a cima da pasta *bin* para que englobe a pasta *bin* e todas as outras pastas que estão dentro da pasta  descompactada dentro da pasta *Maven*).
+  Então no campo **Nome da variável** preencha o nome como "M2_HOME" já no campo **Valor da variável** preencha o valor com o caminho da pasta maven no disco local C, se você esta seguindo o tutorial fielmente o valor devera ser C:\Program Files\{nome da pasta maven no disco c}, confira o exemplo na imagem abaixo.
 
-   "**![12.3 crie a variavel m2 home .png](https://bitbucket.org/repo/jAo4pj/images/567282156-12.3%20crie%20a%20variavel%20m2%20home%20.png)**"
+   "**![variavel_m2_home_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_home_configurada_corretamente.png)**"
 
-  Click em Ok.
+  Clique em Ok.
 
-   "**![12.3.1 crie a variavel ok.png](https://bitbucket.org/repo/jAo4pj/images/1080995627-12.3.1%20crie%20a%20variavel%20ok.png)**"
+   "**![variavel_m2_home_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_home_configurada_corretamente_clique_em_ok.png)**"
+
+ Clique em ***Novo***
+
+   "**![janela_variaveis_de_ambiente_clique_em_novo.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_variaveis_de_ambiente_clique_em_novo.png)**"
+
+  Então abrirá a tela para ser criada uma nova variável **path**.
+
+   "**![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)**" 
+
+ Então no campo **Nome da variável** preencha o nome como "M2" já no campo **Valor da variável** preencha o valor com "%M2_HOME%\bin" confira o exemplo na imagem abaixo.
+
+   "**![variavel_m2_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_configurada_corretamente.png)**"
+
+  Clique em Ok.
+
+   "**![variavel_m2_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_configurada_corretamente_clique_em_ok.png)**"
+
+ Clique em ***Novo***
+
+   "**![janela_variaveis_de_ambiente_clique_em_novo.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_variaveis_de_ambiente_clique_em_novo.png)**"
+
+  Então abrirá a tela para ser criada uma nova variável **path**.
+
+   "**![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)**" 
+
+ Então no campo **Nome da variável** preencha o nome como "MAVEN_OPTS" já no campo **Valor da variável** preencha o valor com "-Dfile.encoding=UTF-8" confira o exemplo na imagem abaixo.
+
+   "**![variavel_maven_opts_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_maven_opts_configurada_corretamente.png)**"
+
+  Clique em Ok.
+
+   "**![variavel_maven_opts_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_maven_opts_configurada_corretamente_clique_em_ok.png)**"
 
   Agora Ache a variável **path** e a selecione.
 
-   
    "**![14 select variavel path.png](https://bitbucket.org/repo/jAo4pj/images/3737387661-14%20select%20variavel%20path.png)**"
 
   Click em editar
