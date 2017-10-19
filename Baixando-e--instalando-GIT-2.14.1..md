@@ -92,7 +92,7 @@
 
   4° Passo: Nos não iremos modificar nenhum dos componentes a serem instalados então apenas clique em next.
 
-   "** ![tela_de_componentes_a_serem_instalados_clique_em_next_git.png]](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_componentes_a_serem_instalados_clique_em_next_git.png)**"
+   "** ![tela_de_componentes_a_serem_instalados_clique_em_next_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_componentes_a_serem_instalados_clique_em_next_git.png)**"
 
   Então o instalador ira para a tela de seleção de start:
 
