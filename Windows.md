@@ -10,7 +10,7 @@
  * [[ GIT 2.14.1 | Baixando e  instalando GIT 2.14.1.]].
  * [[Apache Maven 3.5 | Baixando e configurando Apache Maven 3.5 ]].
  * [[ide | IDE ]].
- * [Google Chrome | Google Chrome].
+ * [[Google Chrome | Google Chrome]].
  * [[Chrome Driver | Chrome Driver ]].
 
 ## Baixando o archetype para nosso repositório local
