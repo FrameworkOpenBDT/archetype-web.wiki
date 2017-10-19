@@ -6,8 +6,6 @@
 
 ## Iniciando as configurações
 
-----
-
  ### Download
 
   Para ir direto a página de download do Kit Java clique neste link : 
