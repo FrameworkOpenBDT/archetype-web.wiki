@@ -21,12 +21,12 @@
    (Obs: altamente recomandavel que para manter os padrões de organização crie um diretório no caminho **C:\User\
    {seu.usuario}\Archetype** , e dentro dele realize a clonagem de nosso repositório).
 
-   Para continuar com a clonagem do repositório e download do archetype click [[aqui | Baixando o archetype para nosso 
-   repositório local]].
+   Para continuar com a clonagem do repositório e download do archetype click [[ aqui | Baixando o archetype para nosso 
+   repositório local ]].
 
 ## Instalação
 
-   Após realizar o passo de clonagem e download do archetype com sucesso, iremos realizar a instalação do archetype em nosso catalogo local, para instalar o archetype que você baixou clique [[aqui | instalação do Archetype]] e vá para o nosso tutorial de instalação do archetype. 
+   Após realizar o passo de clonagem e download do archetype com sucesso, iremos realizar a instalação do archetype em nosso catalogo local, para instalar o archetype que você baixou clique [[ aqui | instalação do Archetype ]] e vá para o nosso tutorial de instalação do archetype. 
 
 ## Reutilização do archetype
    
@@ -40,8 +40,8 @@
 ## Criação do projeto via archetype
 
    Agora que configuramos todos os pré requisitos, baixamos e instalamos corretamente o archetype em nosso catalogo local 
-   iremos iniciar a geração de nosso [[primeiro projeto com o archetype OpenBDT | gerando meu primeiro projeto com o 
-   archetype OpenBDT]].
+   iremos iniciar a geração de nosso [[ primeiro projeto com o archetype OpenBDT | gerando meu primeiro projeto com o 
+   archetype OpenBDT ]].
 
 ## Importando o projeto no eclipse 
 
@@ -58,4 +58,4 @@
 
 ## Como usar o Framework OpenBDT ?
 
-  * [[Primeira Automação | Compreendendo e executando exemplo de automação]].
+  * [[ Primeira Automação | Compreendendo e executando exemplo de automação ]].
