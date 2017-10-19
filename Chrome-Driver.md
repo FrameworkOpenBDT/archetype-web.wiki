@@ -6,30 +6,31 @@
 
  ele fará o download de um arquivo .zip  descompacte este arquivo e apague a pasta compactada tudo que precisaremos e o exe, o arquivo provavelmente estará na pasta download. 
 
-"**![chrome_driver_pasta_de_download.png](chrome_driver_pasta_de_download.png)**"
+"**![chrome_driver_pasta_de_download.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/chrome_driver_pasta_de_download.png)**"
 
  mova o chrome drive para a pasta publica dentro do disco local c.
 
-**![chrome_driver_pasta_publica.png](chrome_driver_pasta_publica.png)**"
+**![chrome_driver_pasta_publica.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/chrome_driver_pasta_publica.png)**"
 
  arraste o chromedriver para dentro de navegadores
 
-**![chrome_drive_pasta_navegadores.png](chrome_drive_pasta_navegadores.png)**"
+**![chrome_drive_pasta_navegadores.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/chrome_drive_pasta_navegadores.png)**"
 
  arraste o chrome driver para dentro da pasta Chrome.
 
-"**![chrome_drive_pasta_google_chrome.png](chrome_drive_pasta_google_chrome.png)**"
+"**![chrome_drive_pasta_google_chrome.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/chrome_drive_pasta_google_chrome.png)**"
 
 clique no menu iniciar
 
-"**![generics]()**"
+"**![menu_iniciar_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/menu_iniciar_windows.png)**"
+
 
 na barra de pesquisa digite google então clique com o botão direito do mouse sobre o executável do google e clique em abrir local do arquivo
 
-"**![abrindo_local_do_exe_do_browser_google_chrome.png](abrindo_local_do_exe_do_browser_google_chrome.png)**" 
+"**![abrindo_local_do_exe_do_browser_google_chrome.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/abrindo_local_do_exe_do_browser_google_chrome.png)**" 
 
 na pasta do chrome cole uma copia do chromedrive.exe
 
-"**![chrome_drive_colado_com_o_exe_mesmo_nivel-do_chrome_google.png](chrome_drive_colado_com_o_exe_mesmo_nivel-do_chrome_google.png)**"
+"**![chrome_drive_colado_com_o_exe_mesmo_nivel-do_chrome_google.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/chrome_drive_colado_com_o_exe_mesmo_nivel-do_chrome_google.png)**"
 
  se você esta seguindo ate aqui você já tem todos os pre requisitos instalados.
