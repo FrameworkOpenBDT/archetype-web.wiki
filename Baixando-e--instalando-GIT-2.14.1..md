@@ -13,169 +13,177 @@
 
  ## Download 
 
-  Para fazer o download do **GIT** click neste link [__Download Git__](https://git-scm.com/) ele te redirecionara para a pagina inicial de 
-  download do **GIT**.
+  Para fazer o download do **GIT** click neste link [__Download Git__](https://git-scm.com/) ele te redirecionara para a 
+  pagina inicial do **GIT**.
 
-Caso o link acima não esteja funcionando click [__aqui__] e veja nossa explicação de como chegar a pagina correta de download.
+  Bom estando na página inicial de download selecionaremos o sistema operacional.
 
-Bom estando na página inicial de download selecionaremos o sistema operacional.
+  "**[Pagina_inicial_git_selecionar_windows.png](Pagina_inicial_git_selecionar_windows.png)**"
 
-![01 pagina inicial de download.png](https://bitbucket.org/repo/jAo4pj/images/1918611897-01%20pagina%20inicial%20de%20download.png)
+  Após a seleção abrira a seguinte página:
+  
+  "**[pagina_secundaria_do_git_selecionando_a_arquitetura_do_meu_windows.png]
+  (pagina_secundaria_do_git_selecionando_a_arquitetura_do_meu_windows.png)**"
 
-Após a seleção abrira a seguinte página:
-
-![02 selecionando a arquitetura.png](https://bitbucket.org/repo/jAo4pj/images/1849405736-02%20selecionando%20a%20arquitetura.png)
-
-Nela selecionaremos a arquitetura do sistema que estamos usando e daremos um duplo click (obs: caso não saiba a arquitetura do sistema operacional que esta usando click em uma das opções mais a frente para  aprender descobrir esse tipo de informação crucial do seu sistema [windows], [Linux], [MAC] ou [Solaris]).
-
-----
-
-##Organizando em pastas
-
-Agora com o download concluído Localize o local em que o executável do **GIT** está salvo em sua máquina, provavelmente estará dentro da pasta **Downloads** (obs: caso o executável não esteja na em **Dowloads** veja aqui nosso [tutorial de como achar arquivos baixados no seu navegador]).
-
-![03 pasta de download.png](https://bitbucket.org/repo/jAo4pj/images/30163272-03%20pasta%20de%20download.png)
-
-Iremos recorta-lo (Ctrl+x) da pasta em que estiver e cola-lo(Ctrl+v) na pastas de usuário **Público**.
-
-![04 usuario publico .png](https://bitbucket.org/repo/jAo4pj/images/2984251878-04%20usuario%20publico%20.png)
-
-Recomendamos que para fins de organização você crie uma pasta com o nome de **instalador GIT** por exemplo, e cole o executável dentro dela.
-
-![05 pasta para a organizacao.png](https://bitbucket.org/repo/jAo4pj/images/254947464-05%20pasta%20para%20a%20organizacao.png)
+  Nesta página você ira selecionar qual **GIT** ira baixar poderá ser o (setup de  32 ou 64) baixe o que seja compatível 
+  com seu sistema operacional para saber qual e compatível tecle as teclas "windows+pause/break" e confira no painel de 
+  sistema qual sua arquitetura.
 
 ----
 
-##Instalação
+ ## Organização
 
-Agora com tudo em seu devido lugar iremos iniciar todo o processo de instalação do **GIT** em sua máquina.
+  Agora com o download concluído Localize o local em que o .exe do **GIT** que foi baixado em sua máquina, provavelmente 
+  estará dentro da pasta **Downloads**.
 
+   "**[executavel_do_git_na_pasta_download.png](executavel_do_git_na_pasta_download.png)**"
 
-1° Passo: Click sobre o executável do **GIT** com o direito do mouse.
+  Iremos recorta-lo (Ctrl+x) da pasta em que estiver e cola-lo(Ctrl+v) na pastas de usuário **Público**.
+  
+   "**[executavel_do_git_na_pasta_de_usuario_publico.png](Executavel_do_git_na_pasta_de_usuario_publico.png)**"
+  
+  Para manutenção da organização crie uma pasta no usuário publico com o nome de **instalador GIT** e arraste o 
+  executável para dentro dela.
 
-![06 imagem de click com botao direito do mouse .png](https://bitbucket.org/repo/jAo4pj/images/1933268251-06%20imagem%20de%20click%20com%20botao%20direito%20do%20mouse%20.png)
+   "**[executavel_do_git_na_pasta_usuario_publico_git_instalador.png]
+   (executavel_do_git_na_pasta_usuario_publico_git_instalador.png)**"
 
-Click em executar como administrador.
+----
 
-![07 click em executar como adm.png](https://bitbucket.org/repo/jAo4pj/images/2238630739-07%20click%20em%20executar%20como%20adm.png)
+ ## Instalação
 
-Então ira abrir uma tela de confirmação do sistema operacional:
+  Agora com o instalador em seu devido lugar iremos iniciar todo o processo de instalação do **GIT** em sua máquina siga 
+  atentamente o tutorial.
 
-![08 tela de confirmacao do sistema operacional .png](https://bitbucket.org/repo/jAo4pj/images/1972438467-08%20tela%20de%20confirmacao%20do%20sistema%20operacional%20.png)
+  1° Passo: Clique sobre o executável do **GIT** com o direito do mouse.
+  
+   "**[executando_clique_com_o_direito_do_mouse.png](executando_clique_com_o_direito_do_mouse.png)**"
+  
+  Clique em executar como administrador.
+  
+   "**[clique_em_executar_como_administrador.png](clique_em_executar_como_administrador.png)**"
 
-Click em sim.
+  Então ira abrir uma tela de confirmação do sistema operacional:
 
-![09. click em sim .png](https://bitbucket.org/repo/jAo4pj/images/1316892636-09.%20click%20em%20sim%20.png)
+   "**[tela_de_confirmação_do_sistema_operacional.png](tela_de_confirmação_do_sistema_operacional.png)**"
+  
+  Clique em sim.
+  
+   "**[clique_em_sim.png](clique_em_sim.png)**"
 
-Então será aberta a tela inicial da instalação do **GIT**:
+  Então será aberta a tela inicial da instalação do **GIT**:
+   
+   "**[tela_inicial_de_instalação_do_git.png](tela_inicial_de_instalação_do_git.png)
 
-![10 imagem tela iniicial do git .png](https://bitbucket.org/repo/jAo4pj/images/2528318272-10%20imagem%20tela%20iniicial%20do%20git%20.png)
+  2° Passo: Estando na tela inicial de instalação clique em next:
 
-2° Passo: Estando na tela inicial de instalação tem os termos e licenças para caso queira ler, nesta pagina não iremos fazer nada apenas click em next:
+   "**[tela_inicial_do_git_clique_em_next.png](tela_inicial_do_git_clique_em_next.png)**"
 
-![11 pagina inicial apenas click em next .png](https://bitbucket.org/repo/jAo4pj/images/2472874718-11%20pagina%20inicial%20apenas%20click%20em%20next%20.png)
+  Então ira abrir a tela para seleção do destino da instalação:
 
-então ira abrir a tela para seleção do destino da instalação:
+   "**[tela_de_instalacao_do_git_selecao_de_caminho.png](tela_de_instalacao_do_git_selecao_de_caminho.png)**"
 
-![12 pagina inicial da selecao de caminho.png](https://bitbucket.org/repo/jAo4pj/images/1810537313-12%20pagina%20inicial%20da%20selecao%20de%20caminho.png)
+  3° Passo: não iremos modificar o caminho de instalação padrão, ela deverá ficar em __C:\Program Files\Git__, então 
+  apenas selecione next.
 
-3° Passo: Nos não iremos modificar o caminho de instalação padrão que deverá ficar em __C:\Program Files\Git__, então apenas selecione next (Obs: caso por algum motivo o instalador não consiga achar o caminho padrão descrito mais atrás o escreva manualmente para que não hajam conflitos quanto a instalação).
+   "**[caminho_padrão_de_instalacao_do_git.png](caminho_padrão_de_instalacao_do_git.png)**"
 
-![13 caminho padrão apenas click em next .png](https://bitbucket.org/repo/jAo4pj/images/2306393984-13%20caminho%20padr%C3%A3o%20apenas%20click%20em%20next%20.png)
+  Então a tela dos componentes a serem instalados sera habilitada:
 
-Então a tela dos componentes a serem instalados sera habilitada.  
+   "**[tela_de_componentes_a_serem_instalados_git.png](tela_de_componentes_a_serem_instalados_git.png)**"
 
-![14 tela de componentes sera abilitada.png](https://bitbucket.org/repo/jAo4pj/images/2756058481-14%20tela%20de%20componentes%20sera%20abilitada.png)
+  4° Passo: Nos não iremos modificar nenhum dos componentes a serem instalados então apenas clique em next.
 
-4° Passo: Nos não iremos modificar nenhum dos componentes a serem instalados então apenas click em next.
+   "**[tela_de_componentes_a_serem_instalados_clique_em_next_git.png]
+   (tela_de_componentes_a_serem_instalados_clique_em_next_git.png)**"
 
-![15 Click em next  na pagina de componentes .png](https://bitbucket.org/repo/jAo4pj/images/978425179-15%20Click%20em%20next%20%20na%20pagina%20de%20componentes%20.png)
+  Então o instalador ira para a tela de seleção de start:
 
-Aparecera uma tela de seleção de start
+   "**[tela_de_selecao_smart_git.png](tela_de_selecao_smart_git.png)**"
+   
+  Nada será modificado nesta tela, clique em Next.
+   
+   "**[tela_de_selecao_smart_clique_em_next_git.png](tela_de_selecao_smart_clique_em_next_git.png)**"
 
-![16 tela de selecao smart.png](https://bitbucket.org/repo/jAo4pj/images/385938645-16%20tela%20de%20selecao%20smart.png)
+  Então aparecerá a tela de ajuste de path's.
+   
+   "**[tela_de_ajuste_de_paths_git.png](tela_de_ajuste_de_paths_git.png)**"
 
-Também não modificaremos nada nela, click em Next.
+  5° Passo: Nesta tela nos iremos selecionar a opção **Use Git from Git Bash only**:
+  
+   "**[selecionar_git_bash_only_git.png](selecionar_git_bash_only_git.png)**"
+  
+  Com a opção selecionada clique em Next.
 
-![17 tela de selecao smart click em next.png](https://bitbucket.org/repo/jAo4pj/images/3193424754-17%20tela%20de%20selecao%20smart%20click%20em%20next.png)
+   "**[com_bash_only_selecionado_clique_em_next_git.png](com_bash_only_selecionado_clique_em_next_git.png)**"
 
-Então aparecerá a tela de ajuste de path's.
+  Então a tela de Transportes aparecera.
 
-![18 ajuste de paths.png](https://bitbucket.org/repo/jAo4pj/images/3785893078-18%20ajuste%20de%20paths.png)
+   "**[tela_de_transporte_git.png](tela_de_transporte_git.png)**"
 
-5° Passo: Nesta tela nos iremos selecionar a opção **Use Git from Git Bash only**:
+  6° Passo: na tela de transportes deixaremos a opção **Use the OpenSSL library** selecionada, Click em next.
 
-![19 selecionar git bash.png](https://bitbucket.org/repo/jAo4pj/images/4061122161-19%20selecionar%20git%20bash.png)
+   "**[use_the_open_ssl_library_git.png](use_the_open_ssl_library_git.png)**"
 
-Com  a opção selecionada click em Next.
+  Então a tela de configuração de conversação ira carregar.
 
-![20 com bash only click em next.png](https://bitbucket.org/repo/jAo4pj/images/3979301246-20%20com%20bash%20only%20click%20em%20next.png)
-
-Então a tela de Transportes aparecera.
-
-![21 tela de transporte .png](https://bitbucket.org/repo/jAo4pj/images/2243002254-21%20tela%20de%20transporte%20.png)
-
-6° Passo: Não modificaremos nada na tela de transportes deixaremos a opção **Use the OpenSSL library** selecionada, Click em next.
-
-![22 tela de transporte  apenas clickl em next.png](https://bitbucket.org/repo/jAo4pj/images/2764983034-22%20tela%20de%20transporte%20%20apenas%20clickl%20em%20next.png)
-
-Então a tela de configuração de conversação ira carregar.
-
-![23 tela de conversasão .png](https://bitbucket.org/repo/jAo4pj/images/1815138932-23%20tela%20de%20conversas%C3%A3o%20.png)
+   "**[tela_de_configuracao_de_conversao_git.png](tela_de_configuracao_de_conversao_git.png)**"
  
-Click em next.
+  Clique em next.
+   
+   "**[tela_de_configuracao_de_conversao_git_clique_em_next.png]
+   (tela_de_configuracao_de_conversao_git_clique_em_next.png)**"
+   
+  Então aparecera a tela de configuração do emulador.
+   
+   "**[tela_de_configuração_de_emulador_git.png](tela_de_configuração_de_emulador_git.png)**"
 
-![24 tela de conversasão click em next.png](https://bitbucket.org/repo/jAo4pj/images/1944909821-24%20tela%20de%20conversas%C3%A3o%20click%20em%20next.png)
+  7° Passo: nesta tela você deve escolher o seu terminal emulado, iremos selecionar o **Use MinTTY(the default terminal of 
+  MSYS2)**.
+  
+   "**[use_min_tty_the_default_terminal_of_msys2.png](use_min_tty_the_default_terminal_of_msys2.png)**"
 
-Então aparecera a tela de configuração do emulador.
+  Clique em next.
+   
+   "**[use_min_tty_the_default_terminal_of_msys2_clique_em_next.png]
+   (use_min_tty_the_default_terminal_of_msys2_clique_em_next.png)**"
 
-![25 git  emuladro tela.png](https://bitbucket.org/repo/jAo4pj/images/1318499876-25%20git%20%20emuladro%20tela.png)
+  Então ira carregar a tela para configuração de opções extras, não iremos alterar nada.
 
-7° Passo:Nesta tela você escolher o seu terminal emulado, iremos selecionar o **Use MinTTY(the default terminal of MSYS2)**.
+   "**[Tela_para_configuracoes_extras_git.png](Tela_para_configuracoes_extras_git.png)**"
 
-![26 git  emuladro tela selct.png](https://bitbucket.org/repo/jAo4pj/images/2701279191-26%20git%20%20emuladro%20tela%20selct.png)
+  Clique em next.
 
-Click em next.
+   "**[Tela_para_configuracoes_extras_git_clique_em_next.png](Tela_para_configuracoes_extras_git_clique_em_next.png)**"
 
-![27 git  emuladro tela selct next.png](https://bitbucket.org/repo/jAo4pj/images/893960467-27%20git%20%20emuladro%20tela%20selct%20next.png)
+  A tela de instalação finalizada com sucesso irá aparecer. 
 
-Então ira aparecer a tela para configurações de opções extras, não iremos alterar nada.
+   "**[tela_de_finalizacao_com_sucesso_git.png](tela_de_finalizacao_com_sucesso_git.png)**"
 
-![28 extrras config .png](https://bitbucket.org/repo/jAo4pj/images/2782651060-28%20extrras%20config%20.png)
+  Clique em Finish.
 
-Click em next.
+   "**[tela_de_finalizacao_com_sucesso_git_clique_finish.png](tela_de_finalizacao_com_sucesso_git_clique_finish.png)
 
-![29 extrras config next next .png](https://bitbucket.org/repo/jAo4pj/images/1722786697-29%20extrras%20config%20next%20next%20.png)
+  abrira uma janela no browser com instruções sobre o **GIT** algumas dicas e documentação, caso tenha tempo e 
+  interesse faça a leitura para adquirir alguns conhecimentos extras sobre esta ferramenta. 
 
-Então a tela informando que a instalação foi finalizada com sucesso ira aparecer. 
-
-![30 tela de finalizacao .png](https://bitbucket.org/repo/jAo4pj/images/1813938123-30%20tela%20de%20finalizacao%20.png)
-
-Click em Finish.
-
-![31 tela de finalizacao  finish.png](https://bitbucket.org/repo/jAo4pj/images/892743326-31%20tela%20de%20finalizacao%20%20finish.png)
-
-então ira abrir uma janela no browser com instruções sobre o **GIT** e algumas dicas e documentação, caso tenha tempo e interesse faça a leitura para adquirir alguns conhecimentos extras sobre esta potente ferramenta. 
-
-![32 tela do git .png](https://bitbucket.org/repo/jAo4pj/images/3447564313-32%20tela%20do%20git%20.png)
-
-
-Finalizada a instalação iremos conferir se os componentes que precisamos estão todos presentes.
-
-----
-
-##Conferindo as partes da instalação do GIT#
-
-Click no menu iniciar.
-
-![iniciar .png](https://bitbucket.org/repo/jAo4pj/images/1830873857-iniciar%20.png)
-
-Click na barra de pesquisa, Digite **GIT** Então deverão aparecer os três ícones como os grifados de azul na imagem.
-
-![33 git com suceeso.png](https://bitbucket.org/repo/jAo4pj/images/3023623903-33%20git%20com%20suceeso.png)
-
-Se apareceram parabéns você tem o **GIT** em sua máquina esta pronto para começarmos a trabalhar.
+   "**[tela_de_docs_do_git.png](tela_de_docs_do_git.png)**"
+  
+  Finalizada a instalação iremos conferir se os componentes que utilizaremos estão todos instalados corretamente.
 
 ----
 
-Dúvidas, sugestões ou criticas. [Entre em contato com os responsáveis pelos projetos Framework de automação BDT RSI e Wiki de treinamentos para o Framework BDT RSI](./Fale conosco).
+ ## Conferindo a instalação do GIT
+
+ Clique no menu iniciar.
+
+  "**[generics]()**"
+
+  Clique na barra de pesquisa, Digite **GIT** Então deverão aparecer os três ícones como os grifados de azul na imagem.
+
+   "**[partes_do_git_instaladas_com_sucesso.png](partes_do_git_instaladas_com_sucesso.png)**"
+
+  Se os três ícones apareceram parabéns você tem o **GIT** instalado em sua máquina e está pronto para as próximas fases de nossa configuração.
+
+----
+----
