@@ -8,9 +8,9 @@
  
  * [[ Java JDK 1.8 | Baixando, configurando e instalando  Java JDK 1.8 ]].
  * [[ GIT 2.14.1 | Baixando e  instalando GIT 2.14.1.]].
- * [Google Chrome](https://www.google.com.br/chrome/browser/desktop/index.html).
  * [[Apache Maven 3.5 | Baixando e configurando Apache Maven 3.5 ]].
  * [[ide | IDE ]].
+ * [Google Chrome](https://www.google.com.br/chrome/browser/desktop/index.html).
  * [[Chrome Driver | Chrome Driver ]].
 
 ## Baixando o archetype para nosso repositório local
