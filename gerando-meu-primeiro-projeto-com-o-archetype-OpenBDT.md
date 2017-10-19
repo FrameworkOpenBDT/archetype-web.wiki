@@ -25,11 +25,13 @@ para resolver este problema precisamos fazer uma copia do arquivo de catalogo pa
 
 Vá ate a sua pasta m2 que fica em c:\User\seu.usuario\
 
-"**![catalog_copiado_pra_dentro_de_repository.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/catalog_copiado_pra_dentro_de_repository.png)**"
-
 "**![pasta_m2_nivel_desktop.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pasta_m2_nivel_desktop.png)**"
 
 "**![um_nivel_acima_de_repository_estou__dentro _de_m2.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/um_nivel_acima_de_repository_estou__dentro_de_m2.png)**"
+
+
+"**![catalog_copiado_pra_dentro_de_repository.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/catalog_copiado_pra_dentro_de_repository.png)**"
+
 
 "**![projeto_finalizado_gerado_com_sucesso.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/projeto_finalizado_gerado_com_sucesso.png)**"
 
