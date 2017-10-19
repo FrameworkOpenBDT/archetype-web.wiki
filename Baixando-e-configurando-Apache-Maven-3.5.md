@@ -66,35 +66,31 @@
 
   Abra o painel de sistema __windows + pause break__
 
-   "**![generics](generics)**"
-
-  clique em configurações avançadas
-
-   "**![genreics]()**"
+   "**![painel_de_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/painel_de_sistema.png)**"
 
   Clique em Configurações avançadas do sistema.
 
-   "**![generics]()**"
+   "**![configuracoes_avancadas_do_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/configuracoes_avancadas_do_sistema.png)**"
 
   Então irá abrir a aba de propriedades do sistema.
 
-   "**![generics](https://bitbucket.org/repo/jAo4pj/images/2868333972-10%20tela%20de%20propriedades%20do%20sistema%20.png)**"
+   "**![propriedades_do_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/propriedades_do_sistema.png)**"
 
   Clique em variáveis de ambiente. 
 
-   "**![11.1 click em variaveis de ambiente .png](https://bitbucket.org/repo/jAo4pj/images/290185353-11.1%20click%20em%20variaveis%20de%20ambiente%20.png)**"
+   "**![clique_em_variaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/clique_em_variaveis_de_ambiente.png)**"*"
 
   Então irá abrir a tela de variáveis de ambiente.
 
-   "**![11.2 tela de variaveis de ambiente .png](https://bitbucket.org/repo/jAo4pj/images/1543712924-11.2%20tela%20de%20variaveis%20de%20ambiente%20.png)**"
+   "**![janela_de_vairaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_de_vairaveis_de_ambiente.png)**"
 
   Clique em ***Novo***
 
-   "**![11.3 tela de variaveis click em novo.png](https://bitbucket.org/repo/jAo4pj/images/2788938709-11.3%20tela%20de%20variaveis%20click%20em%20novo.png)**"
+   "**![janela_variaveis_de_ambiente_clique_em_novo.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_variaveis_de_ambiente_clique_em_novo.png)**"
 
   Então abrirá a tela para ser criada uma nova variável **path**.
 
-   "**![12 tela para criar uma nova path.png](https://bitbucket.org/repo/jAo4pj/images/4038079063-12%20tela%20para%20criar%20uma%20nova%20path.png)**"
+   "**![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)**" 
 
   Então nos campos **Nome da variável** e **Valor da variável** escreve respectivamente **M2_HOME** e **caminho da pasta do Maven** (obs: o caminho deve estar um nível a cima da pasta *bin* para que englobe a pasta *bin* e todas as outras pastas que estão dentro da pasta  descompactada dentro da pasta *Maven*).
 
