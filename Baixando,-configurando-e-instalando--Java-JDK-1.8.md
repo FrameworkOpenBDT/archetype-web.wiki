@@ -15,31 +15,38 @@
   1° Passo : Estando na página de download que deverá ser parecida com a da imagem abaixo:
 
 
-  ![imagem_da_pagina_de_dowload_Java_JDK.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/imagem_da_pagina_de_dowload_Java_JDK.png)
+![imagem_da_pagina_de_dowload_Java_JDK.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/imagem_da_pagina_de_dowload_Java_JDK.png)
 
 _____
 
- 2° Passo :  Selecione o download do kit Java Platform (JDK) 8u111 / 8u112:
+ 2° Passo : Selecione o download do kit Java Platform (JDK) 8u111 / 8u112:
 
-   "**![selecionar_aqui_o_botao_download_JDK.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/selecionar_aqui_o_botao_download_JDK.png)**"
 
-  Então está página ou uma semelhante a está ira carregar:
+![selecionar_aqui_o_botao_download_JDK.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/selecionar_aqui_o_botao_download_JDK.png)
 
-   "**![pagina_optional_para_downloads.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pagina_optional_para_downloads.png)**"
+____
 
-  Na primeira tabela que carregar com as versões dos JDK'S você irá aceitar os termos da licença **Accept License 
-  Agreement**:
+ 3° Passo : Então está página ou uma semelhante a está ira carregar:
 
-  (Obs: as releases se atualizam constantemente a deste tutorial e a 144 mas você poderá baixar qualquer versão do JDK 
-  java 8, **__desde que a versão seja compatível com seus sistema operacional consulte sua versão e modelo de sistema 
-  operacional antes de prosseguir__**)
 
-   "**![aceito_os_termos_da_oracle_software_JDK.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/aceito_os_termos_da_oracle_software_JDK.png)**"
+![pagina_optional_para_downloads.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pagina_optional_para_downloads.png)
 
-  Com os termos aceitos você deverá selecionar o quite correspondente a seu sistema operacional windows, linux, etc. 32, 
-  64 bits e etc:
+____
 
-   "**![Download_java_JDK_32_para_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Download_java_JDK_32_para_windows.png)**"
+ 4° Passo : Na primeira tabela da página versões dos JDK'S você irá aceitar os termos da licença 'Accept License Agreement':
+
+(Obs: as releases se atualizam constantemente a deste tutorial e a 144 mas você poderá baixar qualquer versão do JDK java 8, **__desde que a versão seja compatível com seus sistema operacional consulte sua versão e modelo de sistema operacional antes de prosseguir__**)
+
+
+![aceito_os_termos_da_oracle_software_JDK.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/aceito_os_termos_da_oracle_software_JDK.png)
+
+____
+
+ 5° Passo :  Com os termos aceitos você deverá selecionar o quite correspondente a seu sistema operacional windows, linux, etc. 32 ou 64 bits:
+
+
+![Download_java_JDK_32_para_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Download_java_JDK_32_para_windows.png)
+
 
 ----
 
