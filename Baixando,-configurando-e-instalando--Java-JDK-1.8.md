@@ -33,7 +33,7 @@ ____
 
 ____
 
- 4° Passo : Na primeira tabela da página versões dos JDK'S você irá aceitar os termos da licença 'Accept License Agreement':
+ 4° Passo : Na primeira tabela da página com as versões dos JDK'S você irá aceitar os termos da licença 'Accept License Agreement':
 
 (Obs: as releases se atualizam constantemente a deste tutorial e a 144 mas você poderá baixar qualquer versão do JDK java 8, **__desde que a versão seja compatível com seus sistema operacional consulte sua versão e modelo de sistema operacional antes de prosseguir__**)
 
@@ -42,7 +42,7 @@ ____
 
 ____
 
- 5° Passo :  Com os termos aceitos você deverá selecionar o quite correspondente a seu sistema operacional windows, linux, etc. 32 ou 64 bits:
+ 5° Passo :  Com os termos aceitos você deverá selecionar o quite correspondente a seu sistema operacional windows, linux, etc. 32 ou 64 bits, eu estarei utilizando  o JDK 32 pois é compatível com a minha máquina:
 
 
 ![Download_java_JDK_32_para_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Download_java_JDK_32_para_windows.png)
