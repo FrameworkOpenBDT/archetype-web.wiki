@@ -40,45 +40,45 @@
 
   "**![maven_arquivos_zipados_pasta_download.png](maven_arquivos_zipados_pasta_download.png)**"
 
-  Recorte os dois arquivos zipados da pasta de download e os mova para o usuário publico. 
+  Recorte (ctrl+x) os dois arquivos zipados da pasta de download e os cole (ctrl+v) para o usuário publico. 
 
-   "**![05 binarios e fonts na pasta de usuario publico.png](https://bitbucket.org/repo/jAo4pj/images/1764626422-05%20binarios%20e%20fonts%20na%20pasta%20de%20usuario%20publico.png)**"
+   "**![binarios_e_fonts_na_pasta_de_usuario_publico_apache_maven.png](binarios_e_fonts_na_pasta_de_usuario_publico_apache_maven.png)**"
 
   Recomendamos que crie uma pasta com o nome maven e arraste os dois arquivos zipados para dentro dela.
 
-   "**![5.1 antes de 6 pasta .png](https://bitbucket.org/repo/jAo4pj/images/24962198-5.1%20antes%20de%206%20pasta%20.png)**"
+   "**![arquivos_arrastados_para_dentro_da_pasta_maven.png](arquivos_arrastados_para_dentro_da_pasta_maven.png)**"
 
-  Neste primeiro momento iremos descompactar apenas os binários, click como o botão direito do mouse sobre os binários e depois click em **extract Here**.
+  Neste primeiro momento iremos descompactar apenas os binários, clique com o botão direito do mouse sobre os binários e depois clique em **extract Here**.
 
-   "**![06 binarios e fints na pasta maven ja clicando com o direito e extraindo aqui .png](https://bitbucket.org/repo/jAo4pj/images/748134798-06%20binarios%20e%20fints%20na%20pasta%20maven%20ja%20clicando%20com%20o%20direito%20e%20extraindo%20aqui%20.png)**"
+   "**![descompactando_os_binarios_apache_mvn_pasta_publica.png](descompactando_os_binarios_apache_mvn_pasta_publica.png)**"
 
   Então a seguinte pasta irá surgir descompactada. 
 
-   "**![07 pasta ja extraida.png](https://bitbucket.org/repo/jAo4pj/images/3615953107-07%20pasta%20ja%20extraida.png)**"
+   "**![pasta_extraida_apache_maven_binarios_zip.png](pasta_extraida_apache_maven_binarios_zip.png)**"
 
   Agora com os binários descompactados no local correto podemos prosseguir no tutorial, boa leitura.
 
 ----
 
-##configurando as variveis paths
+## configurando as variáveis path's
 
-  Agora iremos configurar as variáveis **path**, estas variáveis são do sistema que configuramos para facilitar o uso de ferramentas no nosso dia a dia, o **Maven** precisa ter suas **path's** configuradas de maneira adequada para proporcionar a nós mais produtividade.
+  Agora iremos configurar as variáveis **path**, estas variáveis são do sistema que configuramos para facilitar o uso de ferramentas no nosso dia a dia, o **maven** precisa ter suas **path's** configuradas de maneira adequada para proporcionar a nós mais produtividade.
 
-  Abra o painel de sistema windows + pause break
+  Abra o painel de sistema __windows + pause break__
 
-   "**![08 pagina de sistema .png](https://bitbucket.org/repo/jAo4pj/images/1936793206-08%20pagina%20de%20sistema%20.png)**"
+   "**![generics](generics)**"
 
   clique em configurações avançadas
 
-   "**![]()**"
+   "**![genreics]()**"
 
   Clique em Configurações avançadas do sistema.
 
-   "**![08.1 click em configurações avançadas do sistema .png](https://bitbucket.org/repo/jAo4pj/images/2233504765-08.1%20click%20em%20configura%C3%A7%C3%B5es%20avan%C3%A7adas%20do%20sistema%20.png)**"
+   "**![generics]()**"
 
   Então irá abrir a aba de propriedades do sistema.
 
-   "**![10 tela de propriedades do sistema .png](https://bitbucket.org/repo/jAo4pj/images/2868333972-10%20tela%20de%20propriedades%20do%20sistema%20.png)**"
+   "**![generics](https://bitbucket.org/repo/jAo4pj/images/2868333972-10%20tela%20de%20propriedades%20do%20sistema%20.png)**"
 
   Clique em variáveis de ambiente. 
 
