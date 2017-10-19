@@ -4,7 +4,7 @@
 
 ## Pré requisitos
    
-  Você precisará ter instalado e configurado em sua máquina, (alguns destes recursos não necessitam de uma instalação apenas se fazendo necessário seu download e configurações). 
+  Você precisará ter instalado e configurado em sua máquina: (Obs: alguns destes recursos não necessitam de uma instalação apenas se fazendo necessário seu download e configurações). 
  
  * [[ Java JDK 1.8 | Baixando, configurando e instalando  Java JDK 1.8 ]].
  * [[ GIT 2.14.1 | Baixando e  instalando GIT 2.14.1.]].
