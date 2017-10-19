@@ -12,8 +12,15 @@ segurando o shift iremos clicar o botão direito do mouse e iremos clicar em abr
 
 "**![Clicando_com_o_direito_enquanto_seguro_o_shift_para_abri_o_bash_na_geracao_projeto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Clicando_com_o_direito_enquanto_seguro_o_shift_para_abri_o_bash_na_geracao_projeto.png)**"
 
+então ira abrir o terminal do git 
+
+"**![terminal_git_aberto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/terminal_git_aberto.png)**"
+
+para gerar o projeto digite no terminal o comando "mvn archetype:generate -DarchetypeCatalog=local"
 
 "**![pagina_de_durante_a_tentativa_de_criacao_do_projeto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pagina_de_durante_a_tentativa_de_criacao_do_projeto.png)**"
+como você pode notar acima o resultado não foi nada bom, isso pode acontecer em algumas maquinas como nos faremos para resolver isto ? 
+
 
 "**![catalog_copiado_pra_dentro_de_repository.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/catalog_copiado_pra_dentro_de_repository.png)**"
 
