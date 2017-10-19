@@ -41,7 +41,7 @@
 
    Agora que configuramos todos os pré requisitos, baixamos e instalamos corretamente o archetype em nosso catalogo local 
    iremos iniciar a geração de nosso [[primeiro projeto com o archetype OpenBDT | gerando meu primeiro projeto com o 
-   archetype OpenBDT ]].
+   archetype OpenBDT]].
 
 ## Importando o projeto no eclipse 
 
