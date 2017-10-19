@@ -1,6 +1,17 @@
+# introdução 
+
+agora com todas as ferramentas devidamente configuradas iremos criar nosso projeto, nosso projeto já vira com um exemplo que sera explicado mais a frente em nossos tutoriais.
+
+## criando novo projeto
+
+primeiro nos iremos entrar dentro da pasta workspace que nos criamos na nossa área de trabalho.
+
 "**![Workspace_vazia_prestes_a_criar_projeto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Workspace_vazia_prestes_a_criar_projeto.png)**"
 
+segurando o shift iremos clicar o botão direito do mouse e iremos clicar em abrir git bash here
+
 "**![Clicando_com_o_direito_enquanto_seguro_o_shift_para_abri_o_bash_na_geracao_projeto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Clicando_com_o_direito_enquanto_seguro_o_shift_para_abri_o_bash_na_geracao_projeto.png)**"
+
 
 "**![pagina_de_durante_a_tentativa_de_criacao_do_projeto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pagina_de_durante_a_tentativa_de_criacao_do_projeto.png)**"
 
