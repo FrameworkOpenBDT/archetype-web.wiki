@@ -197,8 +197,7 @@
   Default locale: pt_BR, platform encoding: UTF-8
   OS name: "windows 7", version: "6.1", arch: "x86", family: "windows"":
 
-   "**![teste_mvn_version_windows_cmd.png]
-   (https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/teste_mvn_version_windows_cmd.png)**"
+   "**![teste_mvn_version_windows_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/teste_mvn_version_windows_cmd.png)**"
    
   Caso você tenha tido sucesso até aqui parabéns o ambiente maven esta configurado com sucesso em sua máquina.
 
