@@ -175,9 +175,9 @@
 
  ### Iniciando teste de configuração
 
-  Agora iniciar o teste para verificarmos se nosso ambiente java está devidamente configurado.
+  Agora iniciar o teste para verificarmos se nosso ambiente maven está devidamente configurado.
 
-  1° Passo: Abra o menu iniciar :
+  Abra o menu iniciar :
 
    "**![menu_iniciar_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/menu_iniciar_windows.png)**"
 
@@ -189,55 +189,18 @@
 
    "**![prompt_de_comandos_aberto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/prompt_de_comandos_aberto.png)**"
 
-  2° Passo: Digite no CMD "javac - version" a seguinte mensagem devera ser exibida , " java version '{a versão do java que 
-  você instalou}' ":
+  Digite no CMD "mvn -version" a seguinte mensagem devera ser exibida , "Apache Maven {a versão do maven que você baixou} 
+  {serial uma serie de letras e numeros}; 2017-04
+  Maven home: C:\Program Files\{versão do maven que você baixou}\bin\..
+  Java version: {versão do java que você baixou}, vendor: Oracle Corporation
+  Java home: C:\Program Files\Java\{versão do java que você baixou}\jre
+  Default locale: pt_BR, platform encoding: UTF-8
+  OS name: "windows 7", version: "6.1", arch: "x86", family: "windows"":
 
-   "**![teste_javac_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/teste_javac_cmd.png)**"
+   "**![teste_mvn_version_windows_cmd.png]
+   (https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/teste_mvn_version_windows_cmd.png)**"
    
-  3° Passo: Digite no CMD "java -version" a seguinte mensagem devera ser exibida , "java version "a versão que você 
-  instalou" Java(TM) SE Runtime Environment (build a versão que você instalou)
-          Java HotSpot(TM) Client VM (build 25.numero da release-b01, mixed mode, sharing)":
-
-   "**![teste_java_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/teste_java_cmd.png)**"
-
-  Caso você tenha tido sucesso até aqui parabéns o java foi instalado com sucesso em sua máquina.
-
-----
--
-
-   "**![14 select variavel path.png](https://bitbucket.org/repo/jAo4pj/images/3737387661-14%20select%20variavel%20path.png)**"
-
-  Click em editar
- 
-   "**![14.4 editar.png](https://bitbucket.org/repo/jAo4pj/images/1348934657-14.4%20editar.png)**"
-
-  No campo **valor da variável** adicione após o ultimo **;** o caminho por extenso da pasta com os descompactados do **Maven** não esqueça de adicionar o ***\bin*** e fechar tudo com **;**.
-
-   "**![15 variavel maven com barra binaria .png](https://bitbucket.org/repo/jAo4pj/images/2327899051-15%20variavel%20maven%20com%20barra%20binaria%20.png)**"
-
-  Click em OK
-
-   "**![15.12 click em ok.png](https://bitbucket.org/repo/jAo4pj/images/729500880-15.12%20click%20em%20ok.png)**"
-
-  Agora Temos o **Maven** configurado instalado e funcionando, mas será que está mesmo funcionando? Borá testar !!!
-
-----
-
- ## verificando as configurações
-
-  Clique no menu iniciar e na barra de pesquisas digite CMD
-
-   "**![17 click no menu iniciar e na barra  de pesquisar digite cme.png](https://bitbucket.org/repo/jAo4pj/images/3101749870-17%20click%20no%20menu%20iniciar%20e%20na%20barra%20%20de%20pesquisar%20digite%20cme.png)**"
-
-  Clique em no CMD então ira abrir o prompt de comandos do windows, então digite **mvn -version**.
-
-   "**![24 então digite mvn - version.png](https://bitbucket.org/repo/jAo4pj/images/645371283-24%20ent%C3%A3o%20digite%20mvn%20-%20version.png)**"
-
-  Tecle enter e devera aparecer a seguinte mensagem no console.
-
-   "**![25 finish.png](https://bitbucket.org/repo/jAo4pj/images/3819921466-25%20finish.png)**"
-
-  Caso a mensagem a cima tenha aparecido para você parabéns esta com tudo pronto para baixar nosso Framework. 
+  Caso você tenha tido sucesso até aqui parabéns o ambiente maven esta configurado com sucesso em sua máquina.
 
 ----
 ----
