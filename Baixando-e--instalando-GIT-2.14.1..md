@@ -1,24 +1,20 @@
-[![seta 2 element.jpg](https://bitbucket.org/repo/jAo4pj/images/1623246559-seta%202%20element.jpg)](./Framework BDT RSI Versão 2.1)
+# Configurando o controlador de versionamento  GIT
+
+ ## Introdução
+
+  Neste tutorial iremos configurar o **GIT** em nossa máquina, antes de tudo iremos lhe proporcionar um breve 
+  esclarecimento sobre o que é o **GIT** e para que ele serve.
+  O **GIT** nada mais é do que um controlador de versionamentos para seus projetos e códigos, em grades empresas com 
+  grandes equipes de desenvolvedores o **GIT** e uma ferramenta indispensável, somando 
+  as forças dos desenvolvedores além de possibilitar processos mais produtivos poupando assim tempo, dores de cabeça e 
+  dinheiro.
 
 ----
 
-#Configurando o controlador de versionamento  GIT
+ ## Download 
 
-
-
-##Introdução##
-
-Olá colaborador seja bem-vindo a mais uma das páginas da wiki da RSI.
-
-Neste tutorial iremos aprender a configurar o **GIT** em nossa máquina, antes de tudo iremos esclarecer o que é o git e para que ele serve, então vamos lá **GIT** nada mais é do que um controlador de versionamentos, ele controla versionamento de arquivos em um repositório **GIT** configurado, apesar de funcionar para versionamentos de arquivos em geral ele é mais difundido para fins de versionamento de códigos de projetos de desenvolvimento de software, em grades empresas com ferramentas próprias e grandes equipes de desenvolvedores o **GIT** e uma ferramenta indispensável, somando as forças dos desenvolvedores no que tange o fato de todos poderem trabalhar ao mesmo tempo em um mesmo projeto, isto poupa tempo, dores de cabeça e dinheiro além de possibilitar processos mais produtivos.
-
-Achou o conceito do **GIT** interessante, aprenda mais sobre está tecnologia com nosso tutorial sobre **GIT** e domine está ferramenta que se faz tão fundamental e tão presente hoje no mercado. 
-
-----
-
-##Download 
-
-Para fazer o download do **GIT** click neste link [__Download Git__] ele te redirecionara para a pagina inicial de download do **GIT**.
+  Para fazer o download do **GIT** click neste link [__Download Git__](https://git-scm.com/) ele te redirecionara para a pagina inicial de 
+  download do **GIT**.
 
 Caso o link acima não esteja funcionando click [__aqui__] e veja nossa explicação de como chegar a pagina correta de download.
 
