@@ -34,7 +34,7 @@
    
    Durante o processo de instalação foi gerada uma pasta "*target*" dentro da pasta do repositório clonado, Para que você possa reutilizar o archetype em outras máquinas sem precisar baixá-lo novamente da web, exclua a pasta "*target*".
    
-   (Obs: se você está seguindo nosso tutorial sua target está dentro do caminho C:\User\{seu.usuario}\Archetype\Archetype)
+   (Obs: se você está seguindo nosso tutorial sua target está dentro do caminho C:\User\{seu.usuario}\Área de trabalho\Archetype\Archetype)
 
 ## Criação do projeto via archetype
 
