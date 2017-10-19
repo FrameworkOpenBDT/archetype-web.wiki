@@ -177,7 +177,7 @@
 
  Clique no menu iniciar.
 
-  "**[generics]()**"
+   "**![menu_iniciar_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/menu_iniciar_windows.png)**"
 
   Clique na barra de pesquisa, Digite **GIT** Então deverão aparecer os três ícones como os grifados de azul na imagem.
 
