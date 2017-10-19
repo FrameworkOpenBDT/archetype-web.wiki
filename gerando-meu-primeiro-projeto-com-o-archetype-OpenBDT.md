@@ -21,6 +21,9 @@ para gerar o projeto digite no terminal o comando "mvn archetype:generate -Darch
 "**![pagina_de_durante_a_tentativa_de_criacao_do_projeto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pagina_de_durante_a_tentativa_de_criacao_do_projeto.png)**"
 como você pode notar acima o resultado não foi nada bom, isso pode acontecer em algumas maquinas como nos faremos para resolver isto ? 
 
+para resolver este problema precisamos fazer uma copia do arquivo de catalogo para dentro da pasta repositório que fica em .m2
+
+Vá ate a sua pasta m2 que fica em c:\User\seu.usuario\
 
 "**![catalog_copiado_pra_dentro_de_repository.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/catalog_copiado_pra_dentro_de_repository.png)**"
 
