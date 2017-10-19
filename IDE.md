@@ -27,36 +27,40 @@
   Então carregara a página final de download basta apenas clicar no grande botão de download laranja que aparece na tela.
    "**![]()**"
   
-## Organização
-   
-## Reutilização do archetype
-   
-   (Obs: Esta parte e opcional caso não queira vela pode pula-la).
-   Durante o processo de instalação foi gerada uma pasta "*target*" dentro da pasta do repositório clonado, Para que você 
-   possa reutilizar o archetype em outras máquinas sem precisar baixá-lo novamente da web, exclua a pasta 
-   "*target*".
-   (Obs: se você está seguindo nosso tutorial ate aqui sua target estará dentro do caminho **C:\User\
-   {seu.usuario}\Archetype\Archetype**)
-
-## Criação do projeto via archetype
-
-   Agora que configuramos todos os pré requisitos, baixamos e instalamos corretamente o archetype em nosso catalogo local 
-   iremos iniciar a geração de nosso [[primeiro projeto com o archetype OpenBDT | gerando meu primeiro projeto com o 
-   archetype OpenBDT ]].
-
-## Importando o projeto no eclipse 
-
-   Com sua eclipse ide descompactada, e aberta na workspace indicada por nossos tutoriais, vá para a pagina inicial do 
-   eclipse ide aberto e inicie os passos abaixo.
+ ## Organização
   
-   * Clique em "**file**".
-   * Clique em "**import**".
-   * Selecione "**maven**".
-   * Clique em "**existem maven projects into workspace**".
-   * Clique em browser e procure pelo projeto que foi criado então "**selecionar pom**".
-   * Clique em "**ok**".
-   * Espere até que o eclipse termine o carregamento e construção, após isto seu projeto esta pronto para uso.
+  Agora com o download concluído Localize o local em que o .zip do eclipse foi baixado em sua máquina, provavelmente 
+  estará dentro da pasta **Downloads**.
 
-## Como usar o Framework OpenBDT ?
+   "** ![]()**"
 
-  * [[Primeira Automação | Compreendendo e executando exemplo de automação]].
+  Iremos recorta-lo (Ctrl+x) da pasta em que estiver e cola-lo(Ctrl+v) na pastas de usuário **Público**.
+  
+   "** ![]()**"
+  
+  Para manutenção da organização crie uma pasta no usuário publico com o nome de **eclipse ide** e arraste o 
+  .zip para dentro dela.
+
+   "** ![]()**"
+
+----
+
+## Utilização do eclipse Ide
+   
+  Entre dentro da pasta do eclipse no Usuário publico clique com o botão direito do mouse sobre o .zip do eclipse e depois clique em extrair aqui
+   "**[]()**"
+
+## Criação de atalhos
+
+   Agora com o eclipse já descompactado entre em sua pasta e clique com o botão direito do mouse sobre o arquivo eclipse.exe
+   "**![]()**"
+
+   iremos em "enviar para" e depois selecionar "enviar para a área de trabalho".
+    "**[]()**"
+
+   Então veremos que agora teremos um arquivo de atalho para abrir o eclipse
+
+
+## Criação da workspace padrão para nossos projetos.
+
+   Agora que temos fácil acesso ao eclipse
