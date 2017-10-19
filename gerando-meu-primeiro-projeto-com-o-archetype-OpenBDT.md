@@ -27,8 +27,11 @@ Vá ate a sua pasta m2 que fica em c:\User\seu.usuario\
 
 "**![pasta_m2_nivel_desktop.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pasta_m2_nivel_desktop.png)**"
 
+entre em m2 la você achara um arquivo chamada archetype-catalog.xml copie este arquivo (ctrl+c)
+
 "**![um_nivel_acima_de_repository_estou__dentro _de_m2.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/um_nivel_acima_de_repository_estou__dentro_de_m2.png)**"
 
+entre dentre dentro de repositório e então cole sua copia la 
 
 "**![catalog_copiado_pra_dentro_de_repository.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/catalog_copiado_pra_dentro_de_repository.png)**"
 
