@@ -35,30 +35,21 @@ entre dentre dentro de repositório e então cole sua copia la
 
 "**![catalog_copiado_pra_dentro_de_repository.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/catalog_copiado_pra_dentro_de_repository.png)**"
 
-
-"**![projeto_finalizado_gerado_com_sucesso.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/projeto_finalizado_gerado_com_sucesso.png)**"
+vamos tentar gerar o projeto novamente mais uma vez repita o comando "mvn archetype:generate -DarchetypeCatalog=local"
 
 "**![executando_o_comando_para_geracao_do_projeto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/executando_o_comando_para_geracao_do_projeto.png)**"
 
+sera aberta uma pequena lista com os archetype's disponíveis em seu catalogo escolha o id do catalogo do OpenBDT (Obs o id e o numero que aparece mais a esquerda do nome do projeto no exemplo abaixo o numero que aparece e 1 então meu id e 1)
+
 "**![escolhendo_o_archetype_que_usaremos_por_id.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/escolhendo_o_archetype_que_usaremos_por_id.png)**"
+
+ Em "groupId" colocaremos o id de nosso projeto, por exemplo *__br.com.meu.projeto__*, ele consiste em 
+"__*domínio + nome da empresa*__", em "ArtifactId" é sera o nome de seu projeto, Sua "**version**" consiste em qual versão seu código está exemplos  "1.0", * "**Package**" deixaremos em branco apenas teclaremos enter.
+
+* Confira todos os dados caso estejam corretos apenas tecle "**Y**" e enter. 
 
 "**![preenchendo_e_confirmando_todos_nossos_dados.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/preenchendo_e_confirmando_todos_nossos_dados.png)**"
 
-nova = Criaremos um maven project, abra o 
-nova =   git bash no diretório que deseja criar o projeto e execute o comando "**mvn archetype:generate -
-nova =   DarchetypeCatalog=local**" 
+como ilustrado na imagem abaixo nosso projeto foi gerado com sucesso
 
-nova =   * Sera apresentado sua lista de catálogos escolha o *__io.openBDT__* para isso basta digitar o id que aparece na nova = frente de *__OpenBDT__* e teclar enter. 
-
-nova =   * Em "**groupId**" colocaremos o id de nosso projeto, por exemplo *__br.com.meu.projeto__*, ele consiste em 
-nova = "__*domínio + nome da empresa*__" 
- 
-nova =   * O "**ArtifactId**" é sera o nome de seu projeto. 
-
-nova =   * Sua "**version**" consiste em qual versão seu código está exemplos  "1.0" , "1.2" , "1.8" etc.  
-
-nova =   * "**Package**" deixaremos em branco apenas teclaremos enter.
-
-nova =   * Confira todos os dados caso estejam corretos apenas tecle "**Y**" e enter. 
-
-nova =   Com isso seu projeto esta gerado. 
+"**![projeto_finalizado_gerado_com_sucesso.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/projeto_finalizado_gerado_com_sucesso.png)**"
