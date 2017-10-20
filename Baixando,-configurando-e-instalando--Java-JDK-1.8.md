@@ -161,23 +161,35 @@ ____
 
   5° Passo: No campo "nome da variável" Iremos colocar "JAVA_HOME", no campo "valor da variável"  você ira colocar o caminho da instalação do seu jdk (Obs: se você esta seguindo todo nosso tutorial até aqui o caminho da instalação será em C:\Program Files\Java\{versão do java este ultimo nível das pastas e geralmente o nome com o numero da versão que estará sendo instalada em sua máquina}) o meu ficou assim:
 
-   "**![java_home.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/java_home.png)**"
+
+![java_home.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/java_home.png)
+
 
    Então clique em "ok" para salvar sua variável de sistema:
 
-   "**![java_home_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/java_home_clique_em_ok.png)**"
+
+![java_home_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/java_home_clique_em_ok.png)
+
+____
 
   6° Passo: No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma):
 
-   "**![variavel_path_selecionada.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_selecionada.png)**"
+
+![variavel_path_selecionada.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_selecionada.png)
+
 
   Clique em editar:
 
-   "**![variavel_path_selecionada_clique_em_editar.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_selecionada_clique_em_editar.png)**"
+
+![variavel_path_selecionada_clique_em_editar.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_selecionada_clique_em_editar.png)
+
 
   Então sera aberta a tela de edição:
 
-   "**![variavel_path_tela_de_edicao.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_tela_de_edicao.png)**"
+
+![variavel_path_tela_de_edicao.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_tela_de_edicao.png)
+
+____
 
   7° Passo: No campo "valor da variável" navegue até o final dos valores nela escritos caso o ultimo caractere do "valor 
   da variável" não seja um ";" adicione o ";" e então comece a escrever após ele, digite os seguintes valores 
