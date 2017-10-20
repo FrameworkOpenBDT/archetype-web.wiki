@@ -56,55 +56,66 @@ ____
  
   1° Passo: localize o .exe do java que você baixou (__provavelmente estará na pasta Downloads__):
 
-   "**![exe_do_java_jdk_pasta_de_dowloads.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/exe_do_java_jdk_pasta_de_dowloads.png)**"
 
-  2° Passo: Recorte para a pasta de usuário público de seu computador (__sugestão na pasta de usuário publico crie uma 
-  pasta chamada java e cole o .exe dentro desta pasta, isso ajuda na organização do seu ambiente de trabalho__):
+![exe_do_java_jdk_pasta_de_dowloads.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/exe_do_java_jdk_pasta_de_dowloads.png)
 
-   "**![exe_do_java_jdk_pasta_usuario_publico_pasta_java.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/exe_do_java_jdk_pasta_usuario_publico_pasta_java.png)**"
+____
 
-  3° Passo: Click com o botão direito do mouse sobre o .exe e o execute como administrador:
-   
-   "**![exe_do_java_jdk_executando_como_adm.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/exe_do_java_jdk_executando_como_adm.png)**"
+  2° Passo: Recorte o .exe para a pasta de usuário público de seu computador, na pasta de usuário publico crie uma 
+  pasta chamada java e cole o .exe dentro desta pasta, isso ajuda na organização do seu ambiente de trabalho:
 
-  4° Passo: Está e a pagina inicial do instalador JDK Click em next:
 
-   "**![instalador_JDK_pagina_inicial.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/instalador_JDK_pagina_inicial.png)**"
+![exe_do_java_jdk_pasta_usuario_publico_pasta_java.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/exe_do_java_jdk_pasta_usuario_publico_pasta_java.png)
 
-  5° Passo: Estas são algumas features opcionais não iremos mexer em nenhuma delas pois queremos utilizar todos os 
-  recursos, click em next:
+____
 
-   "**![instalador_JDK_pagina_features.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/instalador_JDK_pagina_features.png)**"
+  3° Passo: Clique com o botão direito do mouse sobre o .exe do java e o execute como administrador:
  
-  6° Passo: Nesta parte temos a chance de alterar o local da instalação por padrão sempre colocaremos em C:\Program 
-  Files\Java\{versão do java este ultimo nível das pastas e geralmente o nome com o numero da versão que estará sendo 
-  instalada em sua máquina} (geralmente não precisamos setar este caminho ele por padrão) click em próximo:
+  
+![exe_do_java_jdk_executando_como_adm.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/exe_do_java_jdk_executando_como_adm.png)
 
-   "**![instalador_JDK_pagina_caminho_da_instalacao.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/instalador_JDK_pagina_caminho_da_instalacao.png)**"
+____
 
-  7° Passo: Aguarde o carregamento, java pode levar uma relevante quantidade de tempo para ser instalado quando a 
-  instalação for finalizada com sucesso aparecera a seguinte tela pode apenas __clicar em close__:
+  4° Passo: A pagina inicial do instalador JDK ira carregar Clique em next:
 
-   "**![instalador_JDK_pagina_de_sucesso_na_instalacao.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/instalador_JDK_pagina_de_sucesso_na_instalacao.png)**"
 
+![instalador_JDK_pagina_inicial.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/instalador_JDK_pagina_inicial.png)
+
+____
+
+  5° Passo: Então iram aparecer algumas features opcionais não iremos mexer em nenhuma delas pois queremos utilizar todos os recursos da ferramenta , clique em next:
+
+
+![instalador_JDK_pagina_features.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/instalador_JDK_pagina_features.png)
+ 
+____
+
+  6° Passo: Nesta parte da instalação e nos dada a opção de alterar o local da instalação por padrão sempre colocaremos em C:\Program Files\Java\{versão do java este ultimo nível das pastas e geralmente o nome com o numero da versão que estará sendo instalada em sua máquina} (geralmente não precisamos setar este caminho ele e um caminho padrão) clique em próximo:
+
+
+![instalador_JDK_pagina_caminho_da_instalacao.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/instalador_JDK_pagina_caminho_da_instalacao.png)
+
+____
+
+  7° Passo: Nesta parte você precisara aguardar o carregamento, java pode levar uma relevante quantidade de tempo para ser instalado quando a instalação for finalizada com sucesso aparecera a tela da imagem abaixo você pode simplesmente fechar esta tela:
+
+
+![instalador_JDK_pagina_de_sucesso_na_instalacao.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/instalador_JDK_pagina_de_sucesso_na_instalacao.png)
+
+____
 ----
 
  ### Adicionando Java as variáveis de ambiente
 
-  Sempre escutamos falar que é essencial configurar as variáveis de ambiente para alguns programas mas, O que e variável 
-  de ambiente e para que serve as tais variáveis? 
+  Sempre ouvimos falar que é essencial configurar as variáveis de ambiente para alguns programas, mas O que e variável de ambiente?. E para que servem essas tais variáveis ?. 
 
-  De forma resumida, variável de ambiente nada mais é do que uma variável que geralmente contém informações sobre o 
-  sistema, como caminhos de diretórios específicos, caminhos para executáveis, caminhos para binários, preferências do 
-  utilizador etc. elas são muito usadas para optimizar nossas tarefas do dia-a-dia ao deixar bem mais acessíveis recursos 
-  que usamos com demasiada frequência. 
+  irei responder estas questões de forma resumida, variável de ambiente nada mais é do que uma variável que geralmente contém informações sobre o sistema, como caminhos de diretórios específicos, caminhos para executáveis, caminhos para binários, preferências do utilizador etc. elas são muito utilizadas para optimizar nossas tarefas do dia-a-dia ao tornar bem mais acessíveis recursos que usamos com demasiada frequência. 
 
-  Ao termino desta configuração de variáveis " path " seremos capazes de chamar comandos Java de qualquer parte do nosso 
-  disco.
+  Ao termino desta configuração de variáveis 'path' seremos capazes de chamar comandos Java de qualquer parte do nosso disco.
 
   Vamos ao passo a passo.
 
-  1° Passo: abra o "Painel do Sistema" (* dica Acione as teclas "**windows+pause/break**" *): 
+  1° Passo: abra o 'Painel do Sistema' (*dica Acione as teclas "**windows+pause/break**"*): 
 
    "**![painel_de_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/painel_de_sistema.png)**"
 
