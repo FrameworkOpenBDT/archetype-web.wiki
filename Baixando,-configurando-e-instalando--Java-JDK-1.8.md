@@ -117,36 +117,49 @@ ____
 
   1° Passo: abra o 'Painel do Sistema' (*dica Acione as teclas "**windows+pause/break**"*): 
 
-   "**![painel_de_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/painel_de_sistema.png)**"
+
+![painel_de_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/painel_de_sistema.png)
+
+_____
 
   2° Passo: Clique em "configurações avançadas do sistema":
    
-   "**![configuracoes_avancadas_do_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/configuracoes_avancadas_do_sistema.png)**"
+
+![configuracoes_avancadas_do_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/configuracoes_avancadas_do_sistema.png)
 
   Então se abrira Abrira a janela de "propriedades do sistema":
 
-   "**![propriedades_do_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/propriedades_do_sistema.png)**"
+
+![propriedades_do_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/propriedades_do_sistema.png)
+
+____
 
   3° Passo: Click em "variáveis de ambiente":
 
-   "**![clique_em_variaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/clique_em_variaveis_de_ambiente.png)**"
+
+![clique_em_variaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/clique_em_variaveis_de_ambiente.png)
 
   Então se abria uma pequena janela para a configurações das variáveis:
 
-   "**![janela_de_vairaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_de_vairaveis_de_ambiente.png)**"
+
+![janela_de_vairaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_de_vairaveis_de_ambiente.png)
+
+____
 
   4° Passo: No grid "variáveis do sistema" clique em "novo":
 
-   "**![janela_variaveis_de_ambiente_clique_em_novo.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_variaveis_de_ambiente_clique_em_novo.png)**"
+
+![janela_variaveis_de_ambiente_clique_em_novo.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_variaveis_de_ambiente_clique_em_novo.png)
   
+
   Então sera aberta a janela para criação de uma nova variável:
    
-   "**![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)**" 
+
+![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)
   
-  5° Passo: No campo "nome da variável" Iremos colocar "JAVA_HOME", no campo "valor da variável"  você ira colocar o 
-  caminho da instalação do seu jdk (Obs: se você esta seguindo todo nosso tutorial até aqui o caminho da instalação será 
-  em C:\Program Files\Java\{versão do java este ultimo nível das pastas e geralmente o nome com o numero da versão que  
-  estará sendo instalada em sua máquina}) o meu ficou assim:
+____
+
+  5° Passo: No campo "nome da variável" Iremos colocar "JAVA_HOME", no campo "valor da variável"  você ira colocar o caminho da instalação do seu jdk (Obs: se você esta seguindo todo nosso tutorial até aqui o caminho da instalação será em C:\Program Files\Java\{versão do java este ultimo nível das pastas e geralmente o nome com o numero da versão que estará sendo instalada em sua máquina}) o meu ficou assim:
 
    "**![java_home.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/java_home.png)**"
 
