@@ -13,7 +13,7 @@
 
  ## Download 
 
-  Para fazer o download do **GIT** click neste link [__Download Git__](https://git-scm.com/) ele te redirecionara para a 
+  Para fazer o download do **GIT** click neste link [__Download Git__](https://git-scm.com/downloads) ele te redirecionara para a 
   pagina inicial do **GIT**.
 
   Bom estando na página inicial de download selecionaremos o sistema operacional.
