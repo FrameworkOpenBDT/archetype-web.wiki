@@ -29,7 +29,7 @@ Terminal aberto:
 ![terminal_git_aberto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/terminal_git_aberto.png)
 
 
-No terminal aberto do git digite o comando "git clone https://github.com/OpenBDT/archetype.git" e tecle 'enter'
+No terminal aberto do git digite o comando " git clone https://github.com/OpenBDT/archetype.git " e tecle 'enter'
 o projeto devera aparecer as mensagens assim como aparece abaixo e um status de sucesso:
 
 
