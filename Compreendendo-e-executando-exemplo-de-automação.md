@@ -25,7 +25,7 @@
    
    Para salvar o report produzido pelo serenity  no caminho que deseja modifique a linha "**serenity.outputDirectory=C:/report/bdd**", apenas se faz necessário que modifique o caminho da pasta e o Framework estará pronto para salvar seus report's no diretório desejado.
    
-   Os report's produzidos pelo framework OpenBDT são gerados em uma pasta dentro do projeto que fica no caminho '**src/test/resource/production/**'
+   Os report's produzidos pelo framework OpenBDT são gerados em uma pasta dentro do projeto que fica no caminho '**src\test\resources\template\production**', neste  local temos o report gerado pelo OpenBDT o arquivo index.html possui gráficos e dados de suas execuções para que assim você tenha uma noção visualmente clara de seus erros, falhas, pendencias e sucessos. 
 
 
 ## Gherkin
