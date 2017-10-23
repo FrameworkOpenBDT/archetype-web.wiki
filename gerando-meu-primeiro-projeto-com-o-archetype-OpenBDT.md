@@ -37,7 +37,7 @@ Como você pode notar acima o resultado não foi nada bom, isso pode acontecer e
 Para resolver este problema precisamos fazer uma copia do arquivo de catalogo para dentro da pasta repositório que fica em '.m2', vá ate a sua pasta '.m2' que fica em (c:\User\seu.usuario\) (Obs: este caminho e padrão) :
 
 
-![pasta_m2_nivel_desktop.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pasta_m2_nivel_desktop.png)**"
+![pasta_m2_nivel_desktop.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pasta_m2_nivel_desktop.png)
 
 
 Entre em '.m2' la você achara um arquivo chamada 'archetype-catalog.xml' copie este arquivo (ctrl+c):
