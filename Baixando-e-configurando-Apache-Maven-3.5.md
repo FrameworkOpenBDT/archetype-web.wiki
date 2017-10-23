@@ -130,91 +130,117 @@ ____
 
  5° Passo: Clique em 'Novo':
 
-   "**![janela_variaveis_de_ambiente_clique_em_novo.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_variaveis_de_ambiente_clique_em_novo.png)**"
+![janela_variaveis_de_ambiente_clique_em_novo.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_variaveis_de_ambiente_clique_em_novo.png)
 
 
-  Então abrirá a tela para ser criada uma nova variável 'path'.
+  Então abrirá a tela para ser criada uma nova variável 'path':
+
 
 ![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)
 
 ____
 
   
- 5° Passo: Então no campo **Nome da variável** preencha o nome como "M2_HOME" já no campo **Valor da variável** preencha o valor com o caminho da pasta maven no disco local C, se você esta seguindo o tutorial fielmente o valor devera ser C:\Program Files\{nome da pasta maven no disco c}, confira o exemplo na imagem abaixo.
+ 6° Passo: Então no campo 'Nome da variável' preencha o nome como "M2_HOME" já no campo 'Valor da variável' preencha o valor com o caminho da pasta maven no disco local C, se você esta seguindo o tutorial fielmente o valor devera ser C:\Program Files\{nome da pasta maven no disco c}, confira o exemplo na imagem abaixo:
 
-   "**![variavel_m2_home_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_home_configurada_corretamente.png)**"
+![variavel_m2_home_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_home_configurada_corretamente.png)
 
-  Clique em Ok.
+  Clique em Ok:
 
-   "**![variavel_m2_home_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_home_configurada_corretamente_clique_em_ok.png)**"
+![variavel_m2_home_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_home_configurada_corretamente_clique_em_ok.png)
 
- Clique em ***Novo***
+___
 
-   "**![janela_variaveis_de_ambiente_clique_em_novo.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_variaveis_de_ambiente_clique_em_novo.png)**"
+ 7° Passo: Clique em 'Novo':
 
-  Então abrirá a tela para ser criada uma nova variável **path**.
+![janela_variaveis_de_ambiente_clique_em_novo.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_variaveis_de_ambiente_clique_em_novo.png)
 
-   "**![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)**" 
+  Então abrirá a tela para ser criada uma nova variável 'path':
 
- Então no campo **Nome da variável** preencha o nome como "M2" já no campo **Valor da variável** preencha o valor com "%M2_HOME%\bin" confira o exemplo na imagem abaixo.
+![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)
 
-   "**![variavel_m2_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_configurada_corretamente.png)**"
+____
 
-  Clique em Ok.
 
-   "**![variavel_m2_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_configurada_corretamente_clique_em_ok.png)**"
+ 8° Passo: Então no campo 'Nome da variável' preencha o nome como "M2" já no campo 'Valor da variável' preencha o valor com "%M2_HOME%\bin" confira o exemplo na imagem abaixo:
 
- Clique em ***Novo***
+![variavel_m2_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_configurada_corretamente.png)
 
-   "**![janela_variaveis_de_ambiente_clique_em_novo.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_variaveis_de_ambiente_clique_em_novo.png)**"
+  Clique em Ok:
 
-  Então abrirá a tela para ser criada uma nova variável **path**.
 
-   "**![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)**" 
+![variavel_m2_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_configurada_corretamente_clique_em_ok.png)
 
- Então no campo **Nome da variável** preencha o nome como "MAVEN_OPTS" já no campo **Valor da variável** preencha o valor com "-Dfile.encoding=UTF-8" confira o exemplo na imagem abaixo.
+____
 
-   "**![variavel_maven_opts_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_maven_opts_configurada_corretamente.png)**"
+ 9° Passo: Clique em 'Novo':
 
-  Clique em Ok.
+![janela_variaveis_de_ambiente_clique_em_novo.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_variaveis_de_ambiente_clique_em_novo.png)
 
-   "**![variavel_maven_opts_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_maven_opts_configurada_corretamente_clique_em_ok.png)**"
 
-  No grid "variáveis do sistema" iremos selecionar a variável path (obs: caso ainda não exista crie uma):
+  Então abrirá a tela para ser criada uma nova variável 'path':
 
-   "**![variavel_path_selecionada.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_selecionada.png)**"
+
+![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)
+
+___
+
+  10° Passo: Então no campo 'Nome da variável' preencha o nome como "MAVEN_OPTS" já no campo 'Valor da variável' preencha o valor com "-Dfile.encoding=UTF-8" confira o exemplo na imagem abaixo:
+
+![variavel_maven_opts_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_maven_opts_configurada_corretamente.png)
+
+  Clique em Ok:
+
+![variavel_maven_opts_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_maven_opts_configurada_corretamente_clique_em_ok.png)
+
+_____
+
+  11° Passo: No grid 'variáveis do sistema' iremos selecionar a variável path (obs: caso ainda não exista crie uma):
+
+![variavel_path_selecionada.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_selecionada.png)
+
 
   Clique em editar:
 
-   "**![variavel_path_selecionada_clique_em_editar.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_selecionada_clique_em_editar.png)**"
+
+![variavel_path_selecionada_clique_em_editar.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_selecionada_clique_em_editar.png)
+
 
   Então sera aberta a tela de edição:
 
-   "**![variavel_path_tela_de_edicao.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_tela_de_edicao.png)**"
 
-  No campo "valor da variável" navegue até o final dos valores nela escritos caso o ultimo caractere do "valor 
-  da variável" não seja um ";" adicione o ";" e então comece a escrever após ele, digite os seguintes valores 
-  "%M2%\bin;", veja o exemplo abaixo.
+![variavel_path_tela_de_edicao.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_tela_de_edicao.png)
 
-   "**![variavel_path_com_valor_M2_ja_adicionado.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_com_valor_M2_ja_adicionado.png)**"
+____
 
-  Então clique em "OK" para salvar a configuração da sua "path".
+12° Passo:  No campo 'valor da variável' navegue até o final dos valores nela escritos caso o ultimo caractere do 'valor da variável' não seja um ";" adicione o ";" e então comece a escrever após ele, digite os seguintes valores "%M2%", veja o exemplo abaixo:
 
-   "**![variavel_path_com_valor_M2_ja_adicionado_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_com_valor_M2_ja_adicionado_clique_em_ok.png)**"
+
+![variavel_path_com_valor_M2_ja_adicionado.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_com_valor_M2_ja_adicionado.png)
+
+
+  Então clique em "OK" para salvar a configuração da sua 'path':
+
+
+![variavel_path_com_valor_M2_ja_adicionado_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_com_valor_M2_ja_adicionado_clique_em_ok.png)
 
   Então Clique em "OK" para sair.
 
-   "**![variaveis_de_ambiente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variaveis_de_ambiente_clique_em_ok.png)**"
+
+![variaveis_de_ambiente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variaveis_de_ambiente_clique_em_ok.png)
 
   Então Clique em "OK" para sair.
 
-   "**![propriedades_do_sistema_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/propriedades_do_sistema_clique_em_ok.png)**"
+![propriedades_do_sistema_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/propriedades_do_sistema_clique_em_ok.png)
+
 
   Então Clique em "x" para fechar o "Panela de Sistema".
 
-   "**![painel_de_sistema_click_em_fechar.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/painel_de_sistema_click_em_fechar.png)**"
+![painel_de_sistema_click_em_fechar.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/painel_de_sistema_click_em_fechar.png)
 
+____
 ----
+
 
  ### Iniciando teste de configuração
 
