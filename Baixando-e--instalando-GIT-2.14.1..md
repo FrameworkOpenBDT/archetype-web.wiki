@@ -218,8 +218,7 @@ ____
   Clique em Finish.
 
 
-![tela_de_finalizacao_com_sucesso_git_clique_finish.png]
-(https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_finalizacao_com_sucesso_git_clique_finish.png)
+![tela_de_finalizacao_com_sucesso_git_clique_finish.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_finalizacao_com_sucesso_git_clique_finish.png)
 
 
   abrira uma janela no browser com instruções sobre o **GIT** algumas dicas e documentação, caso tenha tempo e 
