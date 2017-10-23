@@ -12,92 +12,135 @@
   
   Como podemos ver e uma ferramenta muito potente e bem completa é agora iremos aprender a baixá-la e configurá-la em nossa máquina.
 
+
+____
 ----
 
  ## Download
 
+
   Clique em [**download do maven**](https://maven.apache.org/download.cgi) para ir à página inicial de download do __Maven__.
+
 
   Página inicial de download do maven:
    
-   "**![Apache_maven_pagina_inicial_de_download.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Apache_maven_pagina_inicial_de_download.png)**"
+![Apache_maven_pagina_inicial_de_download.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Apache_maven_pagina_inicial_de_download.png)
    
-  Iremos selecionar o servidor do qual desejamos realizar o download(Obs: você pode baixar de qualquer servidor sem problemas porém recomendamos que escolha o servidor mais próximo a sua localidade).
 
-   "**![escolhendo_o_servidor_mais_proximo_para_baixar_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/escolhendo_o_servidor_mais_proximo_para_baixar_maven.png)**"
+  Iremos selecionar o servidor do qual desejamos realizar o download(Obs: você pode baixar de qualquer servidor sem problemas porém recomendamos que escolha o servidor mais próximo a sua localidade):
 
-  Então agora que estamos na pagina certa de download iremos fazer o download dos binários e do source code ou simplesmente src. 
 
-   "**![baixando_maven_binarios_e_fonts.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/baixando_maven_binarios_e_fonts.png)**"
+![escolhendo_o_servidor_mais_proximo_para_baixar_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/escolhendo_o_servidor_mais_proximo_para_baixar_maven.png)
+
+
+  Então agora que estamos na pagina certa de download iremos fazer o download dos binários e do source code ou simplesmente src: 
+
+
+![baixando_maven_binarios_e_fonts.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/baixando_maven_binarios_e_fonts.png)
+
 
   Com o download concluído nós seguiremos com o tutorial é importante que você esteja prestado muita atenção.
 
+____
 ----
+
 
  ## Organização
 
- Com o download já concluído localize os arquivos zipados do maven (provavelmente estarão na pasta download).
 
-  "**![maven_arquivos_zipados_pasta_download.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/maven_arquivos_zipados_pasta_download.png)**"
+ Com o download já concluído localize os arquivos zipados do maven (provavelmente estarão na pasta download):
 
-  Recorte (ctrl+x) os dois arquivos zipados da pasta de download e os cole (ctrl+v) para o usuário publico. 
 
-   "**![binarios_e_fonts_na_pasta_de_usuario_publico_apache_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/binarios_e_fonts_na_pasta_de_usuario_publico_apache_maven.png)**"
+![maven_arquivos_zipados_pasta_download.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/maven_arquivos_zipados_pasta_download.png)
 
-  Recomendamos que crie uma pasta com o nome maven e arraste os dois arquivos zipados para dentro dela.
 
-   "**![arquivos_arrastados_para_dentro_da_pasta_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/arquivos_arrastados_para_dentro_da_pasta_maven.png)**"
+  Recorte (ctrl+x) os dois arquivos zipados da pasta de download e os cole (ctrl+v) para o usuário publico: 
 
-  Neste primeiro momento iremos descompactar apenas os binários, clique com o botão direito do mouse sobre os binários e depois clique em **extract Here**.
 
-   "**![descompactando_os_binarios_apache_mvn_pasta_publica.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/descompactando_os_binarios_apache_mvn_pasta_publica.png)**"
+![binarios_e_fonts_na_pasta_de_usuario_publico_apache_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/binarios_e_fonts_na_pasta_de_usuario_publico_apache_maven.png)
 
-  Então a seguinte pasta irá surgir descompactada. 
+  
+   Recomendamos que crie uma pasta com o nome maven e arraste os dois arquivos zipados para dentro dela:
 
-   "**![pasta_extraida_apache_maven_binarios_zip.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pasta_extraida_apache_maven_binarios_zip.png)**"
+
+![arquivos_arrastados_para_dentro_da_pasta_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/arquivos_arrastados_para_dentro_da_pasta_maven.png)
+
+  Neste primeiro momento iremos descompactar apenas os binários, clique com o botão direito do mouse sobre os binários e depois clique em 'extract Here':
+
+
+![descompactando_os_binarios_apache_mvn_pasta_publica.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/descompactando_os_binarios_apache_mvn_pasta_publica.png)
+
+
+  Então a seguinte pasta irá surgir descompactada: 
+
+
+![pasta_extraida_apache_maven_binarios_zip.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pasta_extraida_apache_maven_binarios_zip.png)
+
 
   Agora com os binários descompactados no local correto podemos prosseguir no tutorial, boa leitura.
 
+
+____
 ----
+
 
 ## configurando as variáveis path's
 
+
   Agora iremos configurar as variáveis **path**, estas variáveis são do sistema que configuramos para facilitar o uso de ferramentas no nosso dia a dia, o **maven** precisa ter suas **path's** configuradas de maneira adequada para proporcionar a nós mais produtividade.
 
-  Primeiro iremos copiar a pasta maven que descompactamos para o caminho padrão de nossos programas, vá até a pasta no caminho C:\User\publico\maven\{aqui vai o nome da pasta maven que você descompactou}, copie toda a pasta descompactada para dentro do caminho C:\arquivos de programas\  , deste modo a pasta maven ficara no mesmo nível da pasta java confira na imagem abaixo como tudo deve ficar ao final do procedimento: 
-   "**![como_o_maven_deve_ficar_no_disco_local_c.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/como_o_maven_deve_ficar_no_disco_local_c.png)**"
+
+  1° Passo: Iremos copiar a pasta maven que descompactamos para o caminho padrão de nossos programas, vá até a pasta no caminho C:\User\publico\maven\{aqui vai o nome da pasta maven que você descompactou}, copie toda a pasta descompactada para dentro do caminho C:\arquivos de programas\  , deste modo a pasta maven ficara no mesmo nível da pasta java confira na imagem abaixo como tudo deve ficar ao final do procedimento: 
+
+
+![como_o_maven_deve_ficar_no_disco_local_c.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/como_o_maven_deve_ficar_no_disco_local_c.png)
   
-  Agora que o maven esta na pasta que precisamos iremos começar a configurar as path's.
+___
 
-  Abra o painel de sistema __windows + pause break__
+ 2° Passo: Agora que o maven esta na pasta que precisamos iremos começar a configurar as path's. Abra o painel de sistema (atalho no teclado __windows + pause break__):
 
-   "**![painel_de_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/painel_de_sistema.png)**"
 
-  Clique em Configurações avançadas do sistema.
+![painel_de_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/painel_de_sistema.png)
 
-   "**![configuracoes_avancadas_do_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/configuracoes_avancadas_do_sistema.png)**"
+____
 
-  Então irá abrir a aba de propriedades do sistema.
+ 3° Passo: Clique em 'Configurações avançadas do sistema':
 
-   "**![propriedades_do_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/propriedades_do_sistema.png)**"
 
-  Clique em variáveis de ambiente. 
+![configuracoes_avancadas_do_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/configuracoes_avancadas_do_sistema.png)
 
-   "**![clique_em_variaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/clique_em_variaveis_de_ambiente.png)**"*"
 
-  Então irá abrir a tela de variáveis de ambiente.
+  Então irá abrir a aba de propriedades do sistema:
 
-   "**![janela_de_vairaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_de_vairaveis_de_ambiente.png)**"
 
-  Clique em ***Novo***
+![propriedades_do_sistema.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/propriedades_do_sistema.png)
+
+____
+
+ 4° Passo:  Clique em 'variáveis de ambiente':
+
+![clique_em_variaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/clique_em_variaveis_de_ambiente.png)
+
+
+  Então irá abrir a tela de variáveis de ambiente:
+
+
+![janela_de_vairaveis_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_de_vairaveis_de_ambiente.png)
+
+
+ 5° Passo: Clique em 'Novo':
 
    "**![janela_variaveis_de_ambiente_clique_em_novo.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_variaveis_de_ambiente_clique_em_novo.png)**"
 
-  Então abrirá a tela para ser criada uma nova variável **path**.
 
-   "**![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)**" 
+  Então abrirá a tela para ser criada uma nova variável 'path'.
 
-  Então no campo **Nome da variável** preencha o nome como "M2_HOME" já no campo **Valor da variável** preencha o valor com o caminho da pasta maven no disco local C, se você esta seguindo o tutorial fielmente o valor devera ser C:\Program Files\{nome da pasta maven no disco c}, confira o exemplo na imagem abaixo.
+![janela_nova_variavel_de_ambiente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/janela_nova_variavel_de_ambiente.png)
+
+____
+
+  
+ 5° Passo: Então no campo **Nome da variável** preencha o nome como "M2_HOME" já no campo **Valor da variável** preencha o valor com o caminho da pasta maven no disco local C, se você esta seguindo o tutorial fielmente o valor devera ser C:\Program Files\{nome da pasta maven no disco c}, confira o exemplo na imagem abaixo.
 
    "**![variavel_m2_home_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_home_configurada_corretamente.png)**"
 
