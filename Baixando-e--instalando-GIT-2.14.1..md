@@ -2,51 +2,58 @@
 
  ## Introdução
 
-  Neste tutorial iremos configurar o **GIT** em nossa máquina, antes de tudo iremos lhe proporcionar um breve 
-  esclarecimento sobre o que é o **GIT** e para que ele serve.
-  O **GIT** nada mais é do que um controlador de versionamentos para seus projetos e códigos, em grades empresas com 
-  grandes equipes de desenvolvedores o **GIT** e uma ferramenta indispensável, somando 
-  as forças dos desenvolvedores além de possibilitar processos mais produtivos poupando assim tempo, dores de cabeça e 
-  dinheiro.
+  Neste tutorial iremos configurar o **GIT** em nossa máquina, antes de tudo iremos lhe proporcionar um breve esclarecimento sobre o que é o **GIT** e para que ele serve.
+ 
+  O **GIT** nada mais é do que um controlador de versionamentos para seus projetos e códigos, em grades empresas com grandes equipes de desenvolvedores o **GIT** e uma ferramenta indispensável, somando as forças dos desenvolvedores além de possibilitar processos mais produtivos poupando assim tempo, dores de cabeça e dinheiro.
 
+
+____
 ----
+
 
  ## Download 
 
+
   Para fazer o download do **GIT** click neste link [__Download Git__](https://git-scm.com/downloads) ele te redirecionara para a 
+
   pagina inicial do **GIT**.
+
 
   Bom estando na página inicial de download selecionaremos o sistema operacional.
 
-  "** ![Pagina_inicial_git_selecionar_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Pagina_inicial_git_selecionar_windows.png)**"
+![Pagina_inicial_git_selecionar_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Pagina_inicial_git_selecionar_windows.png)
+
 
   Após a seleção abrira a seguinte página:
   
-  "** ![pagina_secundaria_do_git_selecionando_a_arquitetura_do_meu_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pagina_secundaria_do_git_selecionando_a_arquitetura_do_meu_windows.png)**"
 
-  Nesta página você ira selecionar qual **GIT** ira baixar poderá ser o (setup de  32 ou 64) baixe o que seja compatível 
-  com seu sistema operacional para saber qual e compatível tecle as teclas "windows+pause/break" e confira no painel de 
-  sistema qual sua arquitetura.
+![pagina_secundaria_do_git_selecionando_a_arquitetura_do_meu_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/pagina_secundaria_do_git_selecionando_a_arquitetura_do_meu_windows.png)
 
+  Nesta página você ira selecionar qual **GIT** ira baixar poderá ser o (setup de  32 ou 64) baixe o que seja compatível com seu sistema operacional para saber qual e compatível tecle as teclas "windows+pause/break" e confira no painel de sistema qual sua arquitetura.
+
+
+____
 ----
+
 
  ## Organização
 
-  Agora com o download concluído Localize o local em que o .exe do **GIT** que foi baixado em sua máquina, provavelmente 
-  estará dentro da pasta **Downloads**.
+  Agora com o download concluído Localize o local em que o .exe do **GIT** que foi baixado em sua máquina, provavelmente estará dentro da pasta **Downloads**.
 
-   "** ![executavel_do_git_na_pasta_download.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/executavel_do_git_na_pasta_download.png)**"
+![executavel_do_git_na_pasta_download.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/executavel_do_git_na_pasta_download.png)
 
   Iremos recorta-lo (Ctrl+x) da pasta em que estiver e cola-lo(Ctrl+v) na pastas de usuário **Público**.
   
-   "** ![executavel_do_git_na_pasta_de_usuario_publico.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Executavel_do_git_na_pasta_de_usuario_publico.png)**"
+![executavel_do_git_na_pasta_de_usuario_publico.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Executavel_do_git_na_pasta_de_usuario_publico.png)
   
-  Para manutenção da organização crie uma pasta no usuário publico com o nome de **instalador GIT** e arraste o 
-  executável para dentro dela.
+  Para manutenção da organização crie uma pasta no usuário publico com o nome de **instalador GIT** e arraste o executável para dentro dela.
 
-   "** ![executavel_do_git_na_pasta_usuario_publico_git_instalador.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/executavel_do_git_na_pasta_usuario_publico_git_instalador.png)**"
+![executavel_do_git_na_pasta_usuario_publico_git_instalador.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/executavel_do_git_na_pasta_usuario_publico_git_instalador.png)
 
+
+____
 ----
+
 
  ## Instalação
 
