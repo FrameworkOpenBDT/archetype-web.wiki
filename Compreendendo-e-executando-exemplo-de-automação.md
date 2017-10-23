@@ -21,15 +21,16 @@
 
   ### Caminho Do Report
    
-   O Framework OpenBDT Produz Report para suas execuções, esses report's podem ser salvos no caminho mais comodo para você.
-   Para salvar o report produzido no caminho que deseja modifique a linha "**serenity.outputDirectory=C:/report/bdd**", apenas se faz necessário que modifique o caminho da pasta e o Framework estará pronto para salvar seus report's no diretório desejado.
+   O Framework OpenBDT Produz Report para suas execuções, o serenity também produz os seus próprios report's esses report's podem ser salvos no caminho mais comodo para você.
+   Para salvar o report produzido pelo serenity  no caminho que deseja modifique a linha "**serenity.outputDirectory=C:/report/bdd**", apenas se faz necessário que modifique o caminho da pasta e o Framework estará pronto para salvar seus report's no diretório desejado.
+   Os report's produzidos pelo framework OpenBDT são gerados em uma pasta dentro do projeto que fica no caminho '**src/test/resource/production/**'
 
 
 ## Gherkin
 
- o gherking e o que usaremos para descrever os passos do nosso caso de teste, utilizando palavras como given, when, then e and nós iremos descrever o comportamento para o nosso caso de teste ou no caso do gherking nosso cenário de teste veja abaixo o exemplo de gherking que vem com seu primeiro projeto: 
+ O gherkin e o que usaremos para descrever os passos do nosso caso de teste, utilizando palavras como given, when, then e and nós iremos descrever o comportamento para o nosso caso de teste ou no caso do gherkin nosso cenário de teste veja abaixo o exemplo de gherkin que vem com seu primeiro projeto: 
 
-`        Feature: Cadastrar um usuario no site Automation Practice
+`        feature: Cadastrar um usuário no site Automation Practice
 
          @usrum
          Scenario Outline: Cadastrar usuario um
