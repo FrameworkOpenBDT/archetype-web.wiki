@@ -62,128 +62,193 @@ ____
 
   1° Passo: Clique sobre o executável do **GIT** com o direito do mouse.
   
-   "** ![executando_clique_com_o_direito_do_mouse.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/executando_clique_com_o_direito_do_mouse.png)**"
+
+![executando_clique_com_o_direito_do_mouse.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/executando_clique_com_o_direito_do_mouse.png)
   
+
   Clique em executar como administrador.
   
-   "** ![clique_em_executar_como_administrador.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/clique_em_executar_como_administrador.png)**"
+
+![clique_em_executar_como_administrador.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/clique_em_executar_como_administrador.png)
+
 
   Então ira abrir uma tela de confirmação do sistema operacional:
 
-   "** ![tela_de_confirmação_do_sistema_operacional.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_confirmação_do_sistema_operacional.png)**"
+
+![tela_de_confirmação_do_sistema_operacional.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_confirmação_do_sistema_operacional.png)
   
+
   Clique em sim.
   
-   "**![clique_em_sim.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/clique_em_sim.png)**"
+
+![clique_em_sim.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/clique_em_sim.png)
+
 
   Então será aberta a tela inicial da instalação do **GIT**:
    
-   "** ![tela_inicial_de_instalação_do_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_inicial_de_instalação_do_git.png)
+
+![tela_inicial_de_instalação_do_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_inicial_de_instalação_do_git.png)
+
+_____
 
   2° Passo: Estando na tela inicial de instalação clique em next:
 
-   "** ![tela_inicial_do_git_clique_em_next.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_inicial_do_git_clique_em_next.png)**"
+
+![tela_inicial_do_git_clique_em_next.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_inicial_do_git_clique_em_next.png)
+
 
   Então ira abrir a tela para seleção do destino da instalação:
 
-   "** ![tela_de_instalacao_do_git_selecao_de_caminho.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_instalacao_do_git_selecao_de_caminho.png)**"
+
+![tela_de_instalacao_do_git_selecao_de_caminho.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_instalacao_do_git_selecao_de_caminho.png)
+
+____
 
   3° Passo: não iremos modificar o caminho de instalação padrão, ela deverá ficar em __C:\Program Files\Git__, então 
   apenas selecione next.
 
-   "** ![caminho_padrão_de_instalacao_do_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/caminho_padrão_de_instalacao_do_git.png)**"
+![caminho_padrão_de_instalacao_do_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/caminho_padrão_de_instalacao_do_git.png)
+
 
   Então a tela dos componentes a serem instalados sera habilitada:
 
-   "** ![tela_de_componentes_a_serem_instalados_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_componentes_a_serem_instalados_git.png)**"
+
+![tela_de_componentes_a_serem_instalados_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_componentes_a_serem_instalados_git.png)
+
+_____
 
   4° Passo: Nos não iremos modificar nenhum dos componentes a serem instalados então apenas clique em next.
 
-   "** ![tela_de_componentes_a_serem_instalados_clique_em_next_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_componentes_a_serem_instalados_clique_em_next_git.png)**"
+![tela_de_componentes_a_serem_instalados_clique_em_next_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_componentes_a_serem_instalados_clique_em_next_git.png)
+
 
   Então o instalador ira para a tela de seleção de start:
 
-   "**![tela_de_selecao_smart_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_selecao_smart_git.png)**"
+
+![tela_de_selecao_smart_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_selecao_smart_git.png)
    
+
   Nada será modificado nesta tela, clique em Next.
    
-   "**![tela_de_selecao_smart_clique_em_next_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_selecao_smart_clique_em_next_git.png)**"
+
+![tela_de_selecao_smart_clique_em_next_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_selecao_smart_clique_em_next_git.png)
+
 
   Então aparecerá a tela de ajuste de path's.
    
-   "**![tela_de_ajuste_de_paths_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_ajuste_de_paths_git.png)**"
+
+![tela_de_ajuste_de_paths_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_ajuste_de_paths_git.png)
+
+____
 
   5° Passo: Nesta tela nos iremos selecionar a opção **Use Git from Git Bash only**:
   
-   "**![selecionar_git_bash_only_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/selecionar_git_bash_only_git.png)**"
+
+![selecionar_git_bash_only_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/selecionar_git_bash_only_git.png)
   
+
   Com a opção selecionada clique em Next.
 
-   "**![com_bash_only_selecionado_clique_em_next_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/com_bash_only_selecionado_clique_em_next_git.png)**"
+
+![com_bash_only_selecionado_clique_em_next_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/com_bash_only_selecionado_clique_em_next_git.png)
+
 
   Então a tela de Transportes aparecera.
 
-   "**![tela_de_transporte_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_transporte_git.png)**"
+
+![tela_de_transporte_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_transporte_git.png)
+
+____
 
   6° Passo: na tela de transportes deixaremos a opção **Use the OpenSSL library** selecionada, Click em next.
 
-   "**![use_the_open_ssl_library_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/use_the_open_ssl_library_git.png)**"
+![use_the_open_ssl_library_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/use_the_open_ssl_library_git.png)
+
 
   Então a tela de configuração de conversação ira carregar.
 
-   "**![tela_de_configuracao_de_conversao_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_configuracao_de_conversao_git.png)**"
+
+![tela_de_configuracao_de_conversao_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_configuracao_de_conversao_git.png)
  
+
   Clique em next.
    
-   "**![tela_de_configuracao_de_conversao_git_clique_em_next.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_configuracao_de_conversao_git_clique_em_next.png)**"
+
+![tela_de_configuracao_de_conversao_git_clique_em_next.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_configuracao_de_conversao_git_clique_em_next.png)
    
+
   Então aparecera a tela de configuração do emulador.
    
-   "**![tela_de_configuração_de_emulador_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_configuração_de_emulador_git.png)**"
+
+![tela_de_configuração_de_emulador_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_configuração_de_emulador_git.png)
+
+____
 
   7° Passo: nesta tela você deve escolher o seu terminal emulado, iremos selecionar o **Use MinTTY(the default terminal of 
   MSYS2)**.
   
-   "**![use_min_tty_the_default_terminal_of_msys2.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/use_min_tty_the_default_terminal_of_msys2.png)**"
+
+![use_min_tty_the_default_terminal_of_msys2.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/use_min_tty_the_default_terminal_of_msys2.png)
+
 
   Clique em next.
    
-   "**![use_min_tty_the_default_terminal_of_msys2_clique_em_next.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/use_min_tty_the_default_terminal_of_msys2_clique_em_next.png)**"
+
+![use_min_tty_the_default_terminal_of_msys2_clique_em_next.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/use_min_tty_the_default_terminal_of_msys2_clique_em_next.png)
+
 
   Então ira carregar a tela para configuração de opções extras, não iremos alterar nada.
 
-   "**![Tela_para_configuracoes_extras_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Tela_para_configuracoes_extras_git.png)**"
+
+![Tela_para_configuracoes_extras_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Tela_para_configuracoes_extras_git.png)
+
 
   Clique em next.
 
-   "**![Tela_para_configuracoes_extras_git_clique_em_next.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Tela_para_configuracoes_extras_git_clique_em_next.png)**"
+
+![Tela_para_configuracoes_extras_git_clique_em_next.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Tela_para_configuracoes_extras_git_clique_em_next.png)
+
 
   A tela de instalação finalizada com sucesso irá aparecer. 
 
-   "**![tela_de_finalizacao_com_sucesso_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_finalizacao_com_sucesso_git.png)**"
+
+![tela_de_finalizacao_com_sucesso_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_finalizacao_com_sucesso_git.png)
+
 
   Clique em Finish.
 
-   "**![tela_de_finalizacao_com_sucesso_git_clique_finish.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_finalizacao_com_sucesso_git_clique_finish.png)
+
+![tela_de_finalizacao_com_sucesso_git_clique_finish.png]
+(https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_finalizacao_com_sucesso_git_clique_finish.png)
+
 
   abrira uma janela no browser com instruções sobre o **GIT** algumas dicas e documentação, caso tenha tempo e 
   interesse faça a leitura para adquirir alguns conhecimentos extras sobre esta ferramenta. 
 
-   "**![tela_de_docs_do_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_docs_do_git.png)**"
+![tela_de_docs_do_git.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/tela_de_docs_do_git.png)
   
+
   Finalizada a instalação iremos conferir se os componentes que utilizaremos estão todos instalados corretamente.
 
+____
 ----
 
  ## Conferindo a instalação do GIT
 
+
  Clique no menu iniciar.
 
-   "**![menu_iniciar_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/menu_iniciar_windows.png)**"
+
+![menu_iniciar_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/menu_iniciar_windows.png)
+
 
   Clique na barra de pesquisa, Digite **GIT** Então deverão aparecer os três ícones como os grifados de azul na imagem.
 
-   "**![partes_do_git_instaladas_com_sucesso.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/partes_do_git_instaladas_com_sucesso.png)**"
+
+![partes_do_git_instaladas_com_sucesso.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/partes_do_git_instaladas_com_sucesso.png)
+
+____
+
 
   Se os três ícones apareceram parabéns você tem o **GIT** instalado em sua máquina e está pronto para as próximas fases de nossa configuração.
 
