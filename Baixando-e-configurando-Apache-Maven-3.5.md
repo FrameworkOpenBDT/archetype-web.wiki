@@ -145,7 +145,7 @@ ____
 
 ![variavel_m2_home_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_home_configurada_corretamente.png)
 
-  Clique em Ok:
+  Clique em 'OK':
 
 ![variavel_m2_home_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_home_configurada_corretamente_clique_em_ok.png)
 
@@ -166,7 +166,7 @@ ____
 
 ![variavel_m2_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_configurada_corretamente.png)
 
-  Clique em Ok:
+  Clique em 'OK':
 
 
 ![variavel_m2_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_m2_configurada_corretamente_clique_em_ok.png)
@@ -189,7 +189,7 @@ ___
 
 ![variavel_maven_opts_configurada_corretamente.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_maven_opts_configurada_corretamente.png)
 
-  Clique em Ok:
+  Clique em 'Ok':
 
 ![variavel_maven_opts_configurada_corretamente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_maven_opts_configurada_corretamente_clique_em_ok.png)
 
@@ -200,7 +200,7 @@ _____
 ![variavel_path_selecionada.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_selecionada.png)
 
 
-  Clique em editar:
+  Clique em 'editar':
 
 
 ![variavel_path_selecionada_clique_em_editar.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_selecionada_clique_em_editar.png)
@@ -219,22 +219,22 @@ ____
 ![variavel_path_com_valor_M2_ja_adicionado.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_com_valor_M2_ja_adicionado.png)
 
 
-  Então clique em "OK" para salvar a configuração da sua 'path':
+  Então clique em 'OK' para salvar a configuração da sua 'path':
 
 
 ![variavel_path_com_valor_M2_ja_adicionado_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variavel_path_com_valor_M2_ja_adicionado_clique_em_ok.png)
 
-  Então Clique em "OK" para sair.
+  Então Clique em 'OK' para sair:
 
 
 ![variaveis_de_ambiente_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/variaveis_de_ambiente_clique_em_ok.png)
 
-  Então Clique em "OK" para sair.
+  Então Clique em 'OK' para sair:
 
 ![propriedades_do_sistema_clique_em_ok.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/propriedades_do_sistema_clique_em_ok.png)
 
 
-  Então Clique em "x" para fechar o "Panela de Sistema".
+  Então Clique em 'x' para fechar o 'Painel de Sistema':
 
 ![painel_de_sistema_click_em_fechar.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/painel_de_sistema_click_em_fechar.png)
 
@@ -244,30 +244,27 @@ ____
 
  ### Iniciando teste de configuração
 
-  Agora iniciar o teste para verificarmos se nosso ambiente maven está devidamente configurado.
+  Agora iniciar o teste para verificarmos se nosso ambiente maven está devidamente configurado:
 
-  Abra o menu iniciar :
+  Abra o menu 'iniciar' :
 
-   "**![menu_iniciar_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/menu_iniciar_windows.png)**"
+![menu_iniciar_windows.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/menu_iniciar_windows.png)
 
-  Na barra de pesquisa digite "CMD" e então Clique no "CMD". 
+  Na barra de pesquisa digite "CMD" e então Clique no 'CMD': 
 
-   "**![menu_aberto_digitando_e_abrindo_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/menu_aberto_digitando_e_abrindo_cmd.png)**"
+![menu_aberto_digitando_e_abrindo_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/menu_aberto_digitando_e_abrindo_cmd.png)
 
-  Então ira abir o Prompt de comandos do Windows.
+  Então ira abir o Prompt de comandos do Windows:
 
-   "**![prompt_de_comandos_aberto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/prompt_de_comandos_aberto.png)**"
+![prompt_de_comandos_aberto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/prompt_de_comandos_aberto.png)
 
-  Digite no CMD "mvn -version" a seguinte mensagem devera ser exibida , "Apache Maven {a versão do maven que você baixou} 
-  {serial uma serie de letras e numeros}; 2017-04
-  Maven home: C:\Program Files\{versão do maven que você baixou}\bin\..
-  Java version: {versão do java que você baixou}, vendor: Oracle Corporation
-  Java home: C:\Program Files\Java\{versão do java que você baixou}\jre
-  Default locale: pt_BR, platform encoding: UTF-8
-  OS name: "windows 7", version: "6.1", arch: "x86", family: "windows"":
+  
+Digite no CMD "mvn -version" a seguinte mensagem devera ser exibida , "Apache Maven {a versão do maven que você baixou}{serial uma serie de letras e numeros}; 2017-04 Maven home: C:\Program Files\{versão do maven que você baixou}\bin\..Java version: {versão do java que você baixou}, vendor: Oracle Corporation Java home: C:\Program Files\Java\{versão do java que você baixou}\jre Default locale: pt_BR, platform encoding: UTF-8 OS name: "windows 7", version: "6.1", arch: "x86", family: "windows"":
 
-   "**![teste_mvn_version_windows_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/teste_mvn_version_windows_cmd.png)**"
+
+![teste_mvn_version_windows_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/teste_mvn_version_windows_cmd.png)
    
+
   Caso você tenha tido sucesso até aqui parabéns o ambiente maven esta configurado com sucesso em sua máquina.
 
 ----
