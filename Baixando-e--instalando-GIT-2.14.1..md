@@ -44,7 +44,7 @@ ____
 
   Iremos recorta-lo (Ctrl+x) da pasta em que estiver e cola-lo(Ctrl+v) na pastas de usuário **Público**.
   
-![executavel_do_git_na_pasta_de_usuario_publico.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/Executavel_do_git_na_pasta_de_usuario_publico.png)
+![executavel_do_git_na_pasta_de_usuario_publico.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/executavel_do_git_na_pasta_de_usuario_publico.png)
   
   Para manutenção da organização crie uma pasta no usuário publico com o nome de **instalador GIT** e arraste o executável para dentro dela.
 
