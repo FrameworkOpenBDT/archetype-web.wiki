@@ -15,18 +15,25 @@
    Para utilizar outro browser modificaremos o "__webdriver.driver__" e o "__webdriver.chrome.driver__", como no exemplo abaixo: 
        
        webdriver.driver=firefox
-       webdriver.chrome.driver=C:/desenvolvimento/tools/geckodriver-v0.11.1-win64/geckodriver.exe
+       webdriver.firefox.driver=C:/desenvolvimento/tools/geckodriver-v0.11.1-win64/geckodriver.exe
 
    Para consultar demais browser click aqui.
 
   ### Caminho Do Report
    
-   O Framework OpenBDT Produz Report para suas execuções, o serenity também produz os seus próprios report's esses report's podem ser salvos no caminho mais comodo para você.
+   O serenity produz report's e esse report's podem ser salvos no caminho mais comodo para você.
    
    Para salvar o report produzido pelo serenity  no caminho que deseja modifique a linha "**serenity.outputDirectory=C:/report/bdd**", apenas se faz necessário que modifique o caminho da pasta e o Framework estará pronto para salvar seus report's no diretório desejado.
    
-   Os report's produzidos pelo framework OpenBDT são gerados em uma pasta dentro do projeto que fica no caminho '**src\test\resources\template\production**', neste  local temos o report gerado pelo OpenBDT o arquivo index.html possui gráficos e dados de suas execuções para que assim você tenha uma noção visualmente clara de seus erros, falhas, pendencias e sucessos. 
+## Projeto.properties
 
+você precisará realizar algumas configurações no arquivo "**Projeto.properties**".
+
+   O Framework OpenBDT Produz Report para suas execuções, utilizando um de seus módulos.
+
+   Os report's produzidos pelo Framework OpenBDT são gerados em uma pasta dentro do projeto que fica no caminho '**src\test\resources\template\production**', neste  local temos o report gerado pelo OpenBDT um arquivo index.html possui gráficos e dados de suas execuções para que assim você tenha uma noção visualmente clara de seus erros, falhas, pendencias e sucessos. 
+
+  Caso tenha interesse em modificar o caminho da geração dos relatórios do Framework vá ate o arquivo '**Projeto.properties**' que se encontra na raiz de seu projeto e modifique a linha '**report.outputDirectory**' indicando nela um novo diretório.
 
 ## Gherkin
 
@@ -53,10 +60,17 @@
           | url                                     | email_address      | title | first_name | last_name |
           | http://automationpractice.com/index.php | teste@teste.com.br | mr.   | Teste      | Teste     |
 `
-(OBS: não colocamos todas as linhas que vem no exemplo do archetype pois seriam muitas linhas amais do que as que precisamos para ilustrar o conceito que queremos passar).
 
+(OBS: não colocamos todas as linhas que vem no exemplo do archetype pois seriam muitas linhas amais do que as que precisamos para ilustrar o conceito que queremos passar).
+  
 Veja acima que existem linhas com colunas separadas por "|' abaixo de "examples", estas linhas são o cabeçalho e linha de massa de nossa automação com esta estrutura a massa pode ter varias linhas com valores diferentes para cada linha possibilitando assim a execução de vários e vários casos de teste apenas modificando a massa sem que se precisem reescrever os cenários de test.
 
 ## Executando sua primeira automação
-  Para executar o exemplo de automação abra a classe RunnerTest e executaremos a partir dela, clique com o botão direito dentro do arquivo da classe, depois clique em "run as" e por ultimo clique em "junittest".
+ 
+### JUnit
 
+ Para executar o exemplo de automação abra a classe RunnerTest e executaremos a partir dela, clique com o botão direito dentro do arquivo da classe, depois clique em "run as" e por ultimo clique em "junittest".
+ Obs: executando partindo do Junit você não irá obter os relatórios do Serenit e FrameworkOpenBDT.
+
+### Maven 
+ 
