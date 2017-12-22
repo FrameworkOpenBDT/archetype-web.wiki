@@ -74,17 +74,17 @@ Veja acima que existem linhas com colunas separadas por "|' abaixo de "examples"
 
 ### Maven 
  
- Executando através do executor Maven nós teremos a geração dos report's do Serenity e Framework OpenBDT agora iremos aprender como configurar este agente.
+ Executando o projeto através do executor Maven nós teremos a geração dos report's Serenity e Framework OpenBDT, agora iremos aprender como configurar um agente executor Maven.
 
- 1° Passo: Com o eclipse aberto procure pelo ícone de uma bolinha verde com uma seta branca no meio, como na imagem a baixo.
+ 1° Passo: Com o eclipse aberto e seu projeto já importado procure pelo ícone de uma bolinha verde com uma seta branca no meio , como na imagem a baixo, (estas características dependem do visual que se está utilizando no eclipse como neste tutorial utilizo o eclipse da maneira natural que é baixado estas características por mim descritas são as encontradas na versão mars sem alterações data atual 22/12/2017).
 
 ![01configuracao_agente_executor_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/01configuracao_agente_executor_maven.png)
 
- 2° Agora que localizamos o item pedido no passo acima iremos clicar na seta que há ao lado do mesmo, então se abrira uma pequena janela de opções clique sobre a opção '**Run Configurations...**' .
+ 2° Passo: Agora que localizamos o item pedido no passo acima iremos clicar na seta que há ao lado do mesmo, então se abrira uma pequena janela de opções clique sobre a opção '**Run Configurations...**' .
 
 ![02passo_configuracao_agente_executor_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/02passo_configuracao_agente_executor_maven.png)
 
-Então veremos que irá se abrir um pop-up com vários agentes executores que podem ser utilizados no eclipse. 
+Então veremos que irá se abrir um pop-up com vários possibilidades de agentes executores a serem configurados para que possam ser utilizados no eclipse. 
 
 ![03passo_configuracao_agente_executor_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/03passo_configuracao_agente_executor_maven.png)
 
@@ -92,18 +92,24 @@ Então veremos que irá se abrir um pop-up com vários agentes executores que po
 
 ![04passo_configuracao_agente_executor_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/04passo_configuracao_agente_executor_maven.png)
 
-Então ira abrir uma janela de configuração de agente executor como mostrado na imagem abaixo.
+Então ira abrir uma janela de configuração de agente executor Maven como mostrado na imagem abaixo.
 
 ![05passo_configuracao_agente_executor_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/05passo_configuracao_agente_executor_maven.png)
 
- 4° Passo: você pode alterar o nome do seu agente executor no campo '* Name *' para assim manter a organização caso tenha outros agentes configurados, neste exemplo não irei alterar o nome. No campo '* Base directory *' iremos indicar sobre qual projeto nosso agente ira agir para facilitar no reconhecimento do projeto nos iremos clicar no botão '* Browse Workspace *'
+ 4° Passo: Você pode alterar o nome do seu agente executor no campo '* Name *' para assim manter a organização de seus agentes caso tenha outros agentes configurados para outros projetos, neste exemplo não irei alterar o campo * Name *'. No campo '* Base Directory *' iremos indicar sobre qual projeto nosso agente irá agir para facilitar no reconhecimento do projeto e evitar possíveis erros no preenchimento do campo nós iremos clicar no botão '* Browse Workspace *'
 
 ![06passo_configuracao_agente_executor_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/06passo_configuracao_agente_executor_maven.png)
 
-Como vemos aqui na imagem abaixo aparecera uma lista de todos os projetos que teremos em nossa Workspace e uma pasta chamada RemoteSystemTempFiles que possui alguns arquivos padrões do eclipse iremos clicar sobre o nome do nosso projeto e logo em seguida confirmar com o ok 
+Como podemos ver na imagem abaixo ira aparecer a lista de todos os projetos que teremos em nossa Workspace e uma pasta chamada RemoteSystemTempFiles que possui alguns arquivos padrões do eclipse, iremos clicar sobre o nome do nosso projeto e logo em seguida confirmar clicando sobre o botão OK.
 
 ![07passo_configuracao_agente_executor_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/07passo_configuracao_agente_executor_maven.png)
 
-5° como veremos agora na imagem abaixo o nosso projeto ja foi reconhecido em nossa workspace e o caminho relativo a ele esta preenchido no campo base directory agora iremos setar o goals que basicamente são os mesmo comandos que poderiamos executar via cmd ou bash a linha do goals recebe os seguintes parametros "parametros" logo apos digitalos no campo goals clique em  aplay e depois run caso queira executar instantaneamente ou cancelar caso ainda queira modificar algo e executar mias tarde seu projeto 
+5° Passo: Agora que nosso projeto foi reconhecido em nossa workspace e o caminho relativo a ele esta preenchido no campo '* Base Directory *' iremos setar o valor para o campo '* Goals *' os valores são os mesmo que utilizaremos caso desejem-nos chamar a execução a partir do via cmd ou bash, escreva no '* Goals *' os seguintes parâmetros: 
+'
+
+verify io.openbdt:openbdt.plugin.maven:format-report
+
+' 
+Após digitá-los os valores do campo '* Goals *' Clique em '* Apply *' e depois clique em '* Run *' caso queira executar neste exato momento para realizar um teste e conferir se tudo está OK. 
 
 ![08passo_configuracao_agente_executor_maven.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/08passo_configuracao_agente_executor_maven.png)
