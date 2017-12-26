@@ -4,8 +4,6 @@
 
 * [[Windows | Windows]]
 
-* [[Linux | Linux]]
-
 ## Código aberto 
 
 ### Veja o código fonte do projeto em : https://github.com/OpenBDT/OpenBDT
