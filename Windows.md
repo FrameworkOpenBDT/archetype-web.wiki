@@ -1,6 +1,7 @@
 ## Especificação
 
-Para a elaboração foi utilizado um windows 7 arquitetura 32 bits. 
+Para a elaboração foi utilizado um windows 7 arquitetura 32 bits. É possível que existam variações nos passos caso esteja utilizando uma versão diferente.  
+ 
 
 ## Introdução
 
