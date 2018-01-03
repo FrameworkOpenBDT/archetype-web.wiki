@@ -1,3 +1,7 @@
+## Especificação
+
+Para a elaboração foi utilizado um windows 7  
+
 ## Introdução
 
   Iremos utilizar o archetype do Framework para construir nosso projeto, um archetype cria um protótipo de projeto a partir de um modelo escolhido.
