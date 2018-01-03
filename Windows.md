@@ -1,6 +1,6 @@
 ## Especificação
 
-Para a elaboração foi utilizado um windows 7  
+Para a elaboração foi utilizado um windows 7 arquitetura 32 bits. 
 
 ## Introdução
 
