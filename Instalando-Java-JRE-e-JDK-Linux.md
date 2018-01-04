@@ -1,1 +1,1 @@
-![A.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/EmConstrucao.png)
+![EmConstrucao.jpg](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/EmConstrucao.jpg)
