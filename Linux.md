@@ -38,11 +38,11 @@ Para a elaboração foi utilizado o sistema operacional linux mint kde de arquit
    
 ## Criação do projeto via archetype
 
-   Agora que possuímos todos os pré requisitos configurados, e instalamos corretamente o archetype em nosso catalogo local iremos iniciar a geração de nosso [[ primeiro projeto com o archetype OpenBDT | Gerando meu primeiro projeto com o archetype OpenBDT ]].
+   Agora que possuímos todos os pré-requisitos configurados, e instalamos corretamente o archetype em nosso catalogo local iremos iniciar a geração de nosso [[ primeiro projeto com o archetype OpenBDT no Linux | Gerando primeiro projeto archetype OpenBDT no Linux]].
 
 ## Importando o projeto no eclipse 
 
-   Com sua eclipse ide descompactada, e aberta na workspace indicada por nossos tutoriais, vá para a pagina inicial do eclipse ide aberto e inicie os passos abaixo.
+   Com sua eclipse ide descompactada, vá para a pagina inicial do eclipse ide aberto e inicie os passos abaixo.
   
    * Clique em "**file**".
    * Clique em "**import**".
