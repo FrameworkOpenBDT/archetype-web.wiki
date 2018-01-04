@@ -54,4 +54,4 @@ Para a elaboração foi utilizado o sistema operacional linux mint kde de arquit
 
 ## Como usar o Framework OpenBDT ?
 
-  * [[ Primeira Automação | Compreendendo e executando exemplo de automação ]].
+  * [[ Primeira Automação | Compreendendo e executando exemplo de automação no Linux]].
