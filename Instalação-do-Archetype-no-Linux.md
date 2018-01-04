@@ -1,0 +1,1 @@
+![EmConstrucao.jpg](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/EmConstrucao.jpg)
