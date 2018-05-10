@@ -2,7 +2,7 @@
 
  Para interagir nossa automação com o browser precisaremos de um driver de comunicação que será quem fara o link entre nosso Teste o selenium e o Browser, para nossos tutoriais nós continuaremos a utilizar o Google Chrome como navegador então como driver utilizaremos o chrome driver.
  
- clique neste [link](https://chromedriver.storage.googleapis.com/index.html?path=2.33/) para ser redirecionado a pagina de download do chrome driver, o chrome drive para windows tem apenas uma versão faça o download da mesma ela estará como "chromedriver_win32.zip".
+ clique neste [link](https://chromedriver.storage.googleapis.com/index.html?path=2.38/) para ser redirecionado a pagina de download do chrome driver, o chrome drive para windows tem apenas uma versão faça o download da mesma ela estará como "chromedriver_win32.zip".
 
  ele fará o download de um arquivo .zip  descompacte este arquivo e apague a pasta compactada tudo que precisaremos e o exe, o arquivo provavelmente estará na pasta download. 
 
