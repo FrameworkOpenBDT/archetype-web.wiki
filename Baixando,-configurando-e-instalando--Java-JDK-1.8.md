@@ -248,7 +248,7 @@ ____
 
 ____
 
-  2° Passo: Digite no CMD "javac - version" a seguinte mensagem devera ser exibida , " java version '{a versão do java que 
+  2° Passo: Digite no CMD( Prompt de comandos ) "javac - version" a seguinte mensagem devera ser exibida , " java version '{a versão do java que 
   você instalou}' ":
 
 
@@ -256,7 +256,7 @@ ____
    
 ____
 
-  3° Passo: Digite no CMD "java -version" a seguinte mensagem devera ser exibida , "java version "a versão que você 
+  3° Passo: Digite no CMD( Prompt de comandos ) "java -version" a seguinte mensagem devera ser exibida , "java version "a versão que você 
   instalou" Java(TM) SE Runtime Environment (build a versão que você instalou)
           Java HotSpot(TM) Client VM (build 25.numero da release-b01, mixed mode, sharing)":
 
@@ -267,6 +267,8 @@ ____
 
 
   Caso você tenha tido sucesso até aqui parabéns o java foi instalado com sucesso em sua máquina.
+
+  Obs: Em alguns casos a mensagem ilustrada na imagem acima poderá não aparecer caso isso ocorra feche o Prompt de comandos espere alguns segundos então reabra o Prompt de comandos e digite novamente no CMD (Prompt de comandos) "java -version" e caso tenha configurado tudo conforme descrito em nosso passo a passo a mensagem ilustrada na imagem acima devera ser exibida.     
 
 ----
 ----
