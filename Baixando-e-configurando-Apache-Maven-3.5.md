@@ -259,7 +259,7 @@ ____
 ![prompt_de_comandos_aberto.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/prompt_de_comandos_aberto.png)
 
   
-Digite no CMD "mvn -version" a seguinte mensagem devera ser exibida , "Apache Maven {a versão do maven que você baixou}{serial uma serie de letras e numeros}; 2017-04 Maven home: C:\Program Files\{versão do maven que você baixou}\bin\..Java version: {versão do java que você baixou}, vendor: Oracle Corporation Java home: C:\Program Files\Java\{versão do java que você baixou}\jre Default locale: pt_BR, platform encoding: UTF-8 OS name: "windows 7", version: "6.1", arch: "x86", family: "windows"":
+Digite no CMD ( Prompt de comandos ) "mvn -version" a seguinte mensagem devera ser exibida , "Apache Maven {a versão do maven que você baixou}{serial uma serie de letras e numeros}; 2017-04 Maven home: C:\Program Files\{versão do maven que você baixou}\bin\..Java version: {versão do java que você baixou}, vendor: Oracle Corporation Java home: C:\Program Files\Java\{versão do java que você baixou}\jre Default locale: pt_BR, platform encoding: UTF-8 OS name: "windows 7", version: "6.1", arch: "x86", family: "windows"":
 
 
 ![teste_mvn_version_windows_cmd.png](https://github.com/OpenBDT/ImageDataBaseRepository/blob/master/teste_mvn_version_windows_cmd.png)
@@ -267,5 +267,6 @@ Digite no CMD "mvn -version" a seguinte mensagem devera ser exibida , "Apache Ma
 
   Caso você tenha tido sucesso até aqui parabéns o ambiente maven esta configurado com sucesso em sua máquina.
 
+Obs: Em alguns casos a mensagem ilustrada na imagem acima poderá não aparecer caso isso ocorra feche o Prompt de comandos espere alguns segundos então reabra o Prompt de comandos e digite novamente no CMD (Prompt de comandos) "mvn -version" e caso tenha configurado tudo conforme descrito em nosso passo a passo a mensagem ilustrada na imagem acima devera ser exibida. 
 ----
 ----
